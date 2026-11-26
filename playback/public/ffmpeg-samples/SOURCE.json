@@ -1,0 +1,191 @@
+{
+  "source_id": "ffmpeg-samples",
+  "name": "FFmpeg Samples Archive",
+  "homepage": "https://samples.ffmpeg.org/",
+  "repo_url": null,
+  "commit_hash": null,
+  "license": "Mixed archival test samples (download on demand; do not commit binaries)",
+  "redistribution": "on_demand_only",
+  "notes": "Legacy and niche container samples from samples.ffmpeg.org.",
+  "updated_at": "2026-11-26T12:59:15+11:00",
+  "files": [
+    {
+      "filename": "SS2.dvr-ms",
+      "relpath": "ffmpeg-samples/SS2.dvr-ms",
+      "source_url": "https://samples.ffmpeg.org/dvr_ms/SS2.dvr-ms",
+      "linear": [
+        "ALL-370",
+        "ALL-227"
+      ],
+      "note": "Microsoft DVR-MS",
+      "license": "Mixed archival test samples (download on demand; do not commit binaries)",
+      "commit_hash": null,
+      "downloaded_at": "2026-11-26T06:37:07+11:00",
+      "acquired_via": "reused:external/ALL-227/SS2.dvr-ms",
+      "bytes": 526861,
+      "sha256": "8c8cc5643910cf2fcec9f229c2c31eb7f8870ee664897a2afa8ff979d2009a00",
+      "probe": {
+        "ok": true,
+        "format_name": "asf",
+        "duration_ms": 344,
+        "video_codec": "mpeg2video",
+        "width": 720,
+        "height": 480,
+        "sar": "8:9",
+        "pix_fmt": "yuv420p",
+        "color_transfer": null,
+        "audio_codec": "ac3",
+        "sample_rate": 48000,
+        "channels": 6,
+        "subtitle_codecs": [],
+        "stream_count": 2
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "md_ogg.ogm",
+      "relpath": "ffmpeg-samples/md_ogg.ogm",
+      "source_url": "https://samples.ffmpeg.org/ogg/md_ogg.ogm",
+      "linear": [
+        "ALL-370",
+        "ALL-241"
+      ],
+      "note": "Ogg Media (OGM)",
+      "license": "Mixed archival test samples (download on demand; do not commit binaries)",
+      "commit_hash": null,
+      "downloaded_at": "2026-11-26T06:50:53+11:00",
+      "acquired_via": "reused:external/ALL-241/md_ogg.ogm",
+      "bytes": 1656254,
+      "sha256": "14475de8ba54fb48e6784db76667a7eb011ce8e2011032b327c285697cee7ee4",
+      "probe": {
+        "ok": true,
+        "format_name": "ogg",
+        "duration_ms": 106440,
+        "video_codec": "mpeg4",
+        "width": 304,
+        "height": 176,
+        "sar": "1:1",
+        "pix_fmt": "yuv420p",
+        "color_transfer": null,
+        "audio_codec": "vorbis",
+        "sample_rate": 48000,
+        "channels": 2,
+        "subtitle_codecs": [],
+        "stream_count": 2
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "s2short1.viv",
+      "relpath": "ffmpeg-samples/s2short1.viv",
+      "source_url": "https://samples.ffmpeg.org/vivo/vivo2/s2short1.viv",
+      "linear": [
+        "ALL-370",
+        "ALL-244"
+      ],
+      "note": "VivoActive (VIV)",
+      "license": "Mixed archival test samples (download on demand; do not commit binaries)",
+      "commit_hash": null,
+      "downloaded_at": "2026-11-26T06:37:22+11:00",
+      "acquired_via": "reused:external/ALL-244/s2short1.viv",
+      "bytes": 12693,
+      "sha256": "6b0e203cb64462fbf5bfd5aa4d846a385fffaedda640d763709c3468923ccfac",
+      "probe": {
+        "ok": true,
+        "format_name": "vivo",
+        "duration_ms": 2267,
+        "video_codec": null,
+        "width": 160,
+        "height": 120,
+        "sar": null,
+        "pix_fmt": null,
+        "color_transfer": null,
+        "audio_codec": "siren",
+        "sample_rate": 8000,
+        "channels": 1,
+        "subtitle_codecs": [],
+        "stream_count": 2
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "REC01.act",
+      "relpath": "ffmpeg-samples/REC01.act",
+      "source_url": "https://samples.ffmpeg.org/A-codecs/act/REC01.act",
+      "linear": [
+        "ALL-370",
+        "ALL-357"
+      ],
+      "note": "ACT voice recorder audio",
+      "license": "Mixed archival test samples (download on demand; do not commit binaries)",
+      "commit_hash": null,
+      "downloaded_at": "2026-11-26T06:38:04+11:00",
+      "acquired_via": "reused:external/ALL-357/REC01.act",
+      "bytes": 5120,
+      "sha256": "2ae9ce78d4e3dff7383538e4c08e91a90ab33430cf306890f2d82d2c9ee16906",
+      "probe": {
+        "ok": true,
+        "format_name": "act",
+        "duration_ms": 4590,
+        "video_codec": null,
+        "width": null,
+        "height": null,
+        "sar": null,
+        "pix_fmt": null,
+        "color_transfer": null,
+        "audio_codec": "g729",
+        "sample_rate": 8000,
+        "channels": 1,
+        "subtitle_codecs": [],
+        "stream_count": 1
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "taxis.dvf",
+      "relpath": "ffmpeg-samples/taxis.dvf",
+      "source_url": "https://samples.ffmpeg.org/A-codecs/MSV/taxis.dvf",
+      "linear": [
+        "ALL-370",
+        "ALL-363"
+      ],
+      "note": "Sony DVF voice audio",
+      "license": "Mixed archival test samples (download on demand; do not commit binaries)",
+      "commit_hash": null,
+      "downloaded_at": "2026-11-26T06:38:07+11:00",
+      "acquired_via": "reused:external/ALL-363/taxis.dvf",
+      "bytes": 83968,
+      "sha256": "724da7d9d10d7d8ca32a235617da6fbb67219876e88d1356760423b3d3aa4f2d",
+      "probe": {
+        "ok": true,
+        "validator": "voice_header",
+        "format_name": "dvf",
+        "audio_codec": "dvf"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "07011600.MSV",
+      "relpath": "ffmpeg-samples/07011600.MSV",
+      "source_url": "https://samples.ffmpeg.org/A-codecs/MSV/07011600.MSV",
+      "linear": [
+        "ALL-370",
+        "ALL-367"
+      ],
+      "note": "Sony MSV voice audio",
+      "license": "Mixed archival test samples (download on demand; do not commit binaries)",
+      "commit_hash": null,
+      "downloaded_at": "2026-11-26T06:38:09+11:00",
+      "acquired_via": "reused:external/ALL-367/07011600.MSV",
+      "bytes": 22528,
+      "sha256": "6229250af9e5fbe6d144fb91d803b8c6c9fff16faa6f0e1125f8864e64afad01",
+      "probe": {
+        "ok": true,
+        "validator": "voice_header",
+        "format_name": "msv",
+        "audio_codec": "msv"
+      },
+      "status": "ok"
+    }
+  ]
+}

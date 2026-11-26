@@ -1,0 +1,515 @@
+{
+  "ALL-324": {
+    "path": "fixtures/advanced/hdr10plus.mp4",
+    "sha256": "8d035e7e8079e0a4c7b7a1c749f6d7cc81bc2e0e701dff8c4060a6c3e64f9c7e",
+    "bytes": 208121,
+    "probe": {
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "hevc",
+          "codec_long_name": "H.265 / HEVC (High Efficiency Video Coding)",
+          "profile": "Main 10",
+          "level": 60,
+          "codec_type": "video",
+          "codec_tag_string": "hvc1",
+          "codec_tag": "0x31637668",
+          "width": 320,
+          "height": 240,
+          "coded_width": 320,
+          "coded_height": 240,
+          "has_b_frames": 2,
+          "sample_aspect_ratio": "1:1",
+          "display_aspect_ratio": "4:3",
+          "pix_fmt": "yuv420p10le",
+          "color_range": "tv",
+          "color_space": "bt2020nc",
+          "chroma_location": "left",
+          "field_order": "progressive",
+          "view_ids_available": "",
+          "view_pos_available": "",
+          "id": "0x1",
+          "r_frame_rate": "25/1",
+          "avg_frame_rate": "25/1",
+          "time_base": "1/12800",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 76800,
+          "duration": "6.000000",
+          "bit_rate": "270497",
+          "nb_frames": "150",
+          "extradata_size": 2451,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "und",
+            "handler_name": "VideoHandler",
+            "encoder": "Lavc63.24.100 libx265"
+          }
+        }
+      ],
+      "format": {
+        "filename": "fixtures/advanced/hdr10plus.mp4",
+        "nb_streams": 1,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "6.000000",
+        "size": "208121",
+        "bit_rate": "277494",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2mp41",
+          "encoder": "Lavf63.16.100"
+        }
+      }
+    },
+    "status": "local_media",
+    "license": "原创合成测试素材，可用于项目测试",
+    "notes": "6 秒原创图案，150 帧均带 HDR10+ 元数据，目标亮度在 400/1000 nit 间变化；实际 HDR10+ 显示输出仍需真机验收。"
+  },
+  "ALL-329": {
+    "status": "local_disc",
+    "path": "fixtures/advanced/bluray",
+    "files": [
+      {
+        "path": "fixtures/advanced/bluray/BDMV/BACKUP/CLIPINF/00000.clpi",
+        "sha256": "b8ebba60eaacf7c8fcc5ce8bda933846b672c783885fd5c3d1a24acb6bd7e706",
+        "bytes": 400
+      },
+      {
+        "path": "fixtures/advanced/bluray/BDMV/BACKUP/MovieObject.bdmv",
+        "sha256": "2e1f45c71e9115613102f885ebd17705f35f14f591c2c03d536c462b29158071",
+        "bytes": 290
+      },
+      {
+        "path": "fixtures/advanced/bluray/BDMV/BACKUP/PLAYLIST/00000.mpls",
+        "sha256": "026cd291d27e193f082db7d10105fe9ff3c14047957c35a4261dfd00b5fc392c",
+        "bytes": 170
+      },
+      {
+        "path": "fixtures/advanced/bluray/BDMV/BACKUP/index.bdmv",
+        "sha256": "06d93a945547bc14fa70776f95369d15c7ea4dd3ad1107cfcac6f8ef52114ad4",
+        "bytes": 120
+      },
+      {
+        "path": "fixtures/advanced/bluray/BDMV/CLIPINF/00000.clpi",
+        "sha256": "b8ebba60eaacf7c8fcc5ce8bda933846b672c783885fd5c3d1a24acb6bd7e706",
+        "bytes": 400
+      },
+      {
+        "path": "fixtures/advanced/bluray/BDMV/MovieObject.bdmv",
+        "sha256": "2e1f45c71e9115613102f885ebd17705f35f14f591c2c03d536c462b29158071",
+        "bytes": 290
+      },
+      {
+        "path": "fixtures/advanced/bluray/BDMV/PLAYLIST/00000.mpls",
+        "sha256": "026cd291d27e193f082db7d10105fe9ff3c14047957c35a4261dfd00b5fc392c",
+        "bytes": 170
+      },
+      {
+        "path": "fixtures/advanced/bluray/BDMV/STREAM/00000.m2ts",
+        "sha256": "65fb6413d16db8ce98bd2acef0153c23f50bcc0e99afed1c56b7f36bbdf4ec57",
+        "bytes": 7139328
+      },
+      {
+        "path": "fixtures/advanced/bluray/BDMV/index.bdmv",
+        "sha256": "06d93a945547bc14fa70776f95369d15c7ea4dd3ad1107cfcac6f8ef52114ad4",
+        "bytes": 120
+      }
+    ],
+    "license": "原创合成测试素材，可用于项目测试",
+    "notes": "完整未加密光盘目录；单一主片，8 秒，440 Hz 音轨。目录生成不等于播放支持。"
+  },
+  "ALL-330": {
+    "status": "local_disc",
+    "path": "fixtures/advanced/dvd",
+    "files": [
+      {
+        "path": "fixtures/advanced/dvd/VIDEO_TS/VIDEO_TS.BUP",
+        "sha256": "0dacdf2a5b8e0e9f2e3eadafcae1fbd8498d14119ee589c2714d4460e88ed2b4",
+        "bytes": 6144
+      },
+      {
+        "path": "fixtures/advanced/dvd/VIDEO_TS/VIDEO_TS.IFO",
+        "sha256": "0dacdf2a5b8e0e9f2e3eadafcae1fbd8498d14119ee589c2714d4460e88ed2b4",
+        "bytes": 6144
+      },
+      {
+        "path": "fixtures/advanced/dvd/VIDEO_TS/VTS_01_0.BUP",
+        "sha256": "4076218ff0ead80ab80814b36291a9077a86912536942efdd97ea07d7ab6bda7",
+        "bytes": 12288
+      },
+      {
+        "path": "fixtures/advanced/dvd/VIDEO_TS/VTS_01_0.IFO",
+        "sha256": "4076218ff0ead80ab80814b36291a9077a86912536942efdd97ea07d7ab6bda7",
+        "bytes": 12288
+      },
+      {
+        "path": "fixtures/advanced/dvd/VIDEO_TS/VTS_01_1.VOB",
+        "sha256": "18b27478099613f14d33de0d9dd7422636bd00d48bde30fac279fbc2e2e773d3",
+        "bytes": 6635520
+      }
+    ],
+    "license": "原创合成测试素材，可用于项目测试",
+    "notes": "完整未加密光盘目录；单一主片，8 秒，440 Hz 音轨。目录生成不等于播放支持。"
+  },
+  "ALL-325": {
+    "status": "external_downloaded",
+    "path": "external/ALL-325/Test Jellyfin 1080p DV P5.mp4",
+    "files": [
+      {
+        "path": "external/ALL-325/Test Jellyfin 1080p DV P5.mp4",
+        "sha256": "c0dedeeef7d11c404955e126f9544318cdeb6eab62423528cfde9b567e8ca1a4",
+        "bytes": 50039227,
+        "probe": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "hevc",
+              "codec_long_name": "H.265 / HEVC (High Efficiency Video Coding)",
+              "profile": "Main 10",
+              "level": 123,
+              "codec_type": "video",
+              "codec_tag_string": "dvh1",
+              "codec_tag": "0x31687664",
+              "width": 1920,
+              "height": 1080,
+              "coded_width": 1920,
+              "coded_height": 1088,
+              "has_b_frames": 2,
+              "sample_aspect_ratio": "1:1",
+              "display_aspect_ratio": "16:9",
+              "pix_fmt": "yuv420p10le",
+              "color_range": "pc",
+              "chroma_location": "left",
+              "field_order": "progressive",
+              "view_ids_available": "",
+              "view_pos_available": "",
+              "id": "0x1",
+              "r_frame_rate": "60/1",
+              "avg_frame_rate": "60/1",
+              "time_base": "1/15360",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 460032,
+              "duration": "29.950000",
+              "bit_rate": "13359836",
+              "nb_frames": "1797",
+              "extradata_size": 106,
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0,
+                "non_diegetic": 0,
+                "captions": 0,
+                "descriptions": 0,
+                "metadata": 0,
+                "dependent": 0,
+                "still_image": 0,
+                "multilayer": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler"
+              },
+              "side_data_list": [
+                {
+                  "side_data_type": "DOVI configuration record",
+                  "dv_version_major": 1,
+                  "dv_version_minor": 0,
+                  "dv_profile": 5,
+                  "dv_level": 5,
+                  "rpu_present_flag": 1,
+                  "el_present_flag": 0,
+                  "bl_present_flag": 1,
+                  "dv_bl_signal_compatibility_id": 0,
+                  "dv_md_compression": "none"
+                }
+              ]
+            }
+          ],
+          "format": {
+            "filename": "external/ALL-325/Test Jellyfin 1080p DV P5.mp4",
+            "nb_streams": 1,
+            "nb_programs": 0,
+            "nb_stream_groups": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "29.950000",
+            "size": "50039227",
+            "bit_rate": "13366070",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomdby1iso2mp41",
+              "encoder": "Lavf61.1.100"
+            }
+          }
+        },
+        "profile": "P5",
+        "url": "https://tor1.mirror.jellyfin.org/test-videos/HDR/Dolby%20Vision/Test%20Jellyfin%201080p%20DV%20P5.mp4"
+      },
+      {
+        "path": "external/ALL-325/Test Jellyfin 1080p DV P8.1.mp4",
+        "sha256": "266cda3ffbf46bb73daaf38716ed7dfb2b49e689ca5eb18c585426c1a57957d4",
+        "bytes": 48198953,
+        "probe": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "hevc",
+              "codec_long_name": "H.265 / HEVC (High Efficiency Video Coding)",
+              "profile": "Main 10",
+              "level": 123,
+              "codec_type": "video",
+              "codec_tag_string": "hvc1",
+              "codec_tag": "0x31637668",
+              "width": 1920,
+              "height": 1080,
+              "coded_width": 1920,
+              "coded_height": 1088,
+              "has_b_frames": 2,
+              "sample_aspect_ratio": "1:1",
+              "display_aspect_ratio": "16:9",
+              "pix_fmt": "yuv420p10le",
+              "color_range": "tv",
+              "color_space": "bt2020nc",
+              "color_transfer": "smpte2084",
+              "color_primaries": "bt2020",
+              "chroma_location": "left",
+              "field_order": "progressive",
+              "view_ids_available": "",
+              "view_pos_available": "",
+              "id": "0x1",
+              "r_frame_rate": "60/1",
+              "avg_frame_rate": "60/1",
+              "time_base": "1/15360",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 460032,
+              "duration": "29.950000",
+              "bit_rate": "12868274",
+              "nb_frames": "1797",
+              "extradata_size": 107,
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0,
+                "non_diegetic": 0,
+                "captions": 0,
+                "descriptions": 0,
+                "metadata": 0,
+                "dependent": 0,
+                "still_image": 0,
+                "multilayer": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler"
+              },
+              "side_data_list": [
+                {
+                  "side_data_type": "DOVI configuration record",
+                  "dv_version_major": 1,
+                  "dv_version_minor": 0,
+                  "dv_profile": 8,
+                  "dv_level": 5,
+                  "rpu_present_flag": 1,
+                  "el_present_flag": 0,
+                  "bl_present_flag": 1,
+                  "dv_bl_signal_compatibility_id": 1,
+                  "dv_md_compression": "none"
+                }
+              ]
+            }
+          ],
+          "format": {
+            "filename": "external/ALL-325/Test Jellyfin 1080p DV P8.1.mp4",
+            "nb_streams": 1,
+            "nb_programs": 0,
+            "nb_stream_groups": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "29.950000",
+            "size": "48198953",
+            "bit_rate": "12874511",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomdby1iso2mp41",
+              "encoder": "Lavf61.1.100"
+            }
+          }
+        },
+        "profile": "P8.1",
+        "url": "https://tor1.mirror.jellyfin.org/test-videos/HDR/Dolby%20Vision/Test%20Jellyfin%201080p%20DV%20P8.1.mp4"
+      },
+      {
+        "path": "external/ALL-325/Test Jellyfin 1080p DV P8.4.mp4",
+        "sha256": "eaf21cc55e31694758c9d5cf2ba9f7b448f8447655907380259d4e42a2ea7276",
+        "bytes": 52743679,
+        "probe": {
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "hevc",
+              "codec_long_name": "H.265 / HEVC (High Efficiency Video Coding)",
+              "profile": "Main 10",
+              "level": 123,
+              "codec_type": "video",
+              "codec_tag_string": "hvc1",
+              "codec_tag": "0x31637668",
+              "width": 1920,
+              "height": 1080,
+              "coded_width": 1920,
+              "coded_height": 1088,
+              "has_b_frames": 2,
+              "sample_aspect_ratio": "1:1",
+              "display_aspect_ratio": "16:9",
+              "pix_fmt": "yuv420p10le",
+              "color_range": "tv",
+              "color_space": "bt2020nc",
+              "color_transfer": "arib-std-b67",
+              "color_primaries": "bt2020",
+              "chroma_location": "left",
+              "field_order": "progressive",
+              "view_ids_available": "",
+              "view_pos_available": "",
+              "id": "0x1",
+              "r_frame_rate": "60/1",
+              "avg_frame_rate": "60/1",
+              "time_base": "1/15360",
+              "start_pts": 0,
+              "start_time": "0.000000",
+              "duration_ts": 460032,
+              "duration": "29.950000",
+              "bit_rate": "14082215",
+              "nb_frames": "1797",
+              "extradata_size": 107,
+              "disposition": {
+                "default": 1,
+                "dub": 0,
+                "original": 0,
+                "comment": 0,
+                "lyrics": 0,
+                "karaoke": 0,
+                "forced": 0,
+                "hearing_impaired": 0,
+                "visual_impaired": 0,
+                "clean_effects": 0,
+                "attached_pic": 0,
+                "timed_thumbnails": 0,
+                "non_diegetic": 0,
+                "captions": 0,
+                "descriptions": 0,
+                "metadata": 0,
+                "dependent": 0,
+                "still_image": 0,
+                "multilayer": 0
+              },
+              "tags": {
+                "language": "und",
+                "handler_name": "VideoHandler"
+              },
+              "side_data_list": [
+                {
+                  "side_data_type": "DOVI configuration record",
+                  "dv_version_major": 1,
+                  "dv_version_minor": 0,
+                  "dv_profile": 8,
+                  "dv_level": 5,
+                  "rpu_present_flag": 1,
+                  "el_present_flag": 0,
+                  "bl_present_flag": 1,
+                  "dv_bl_signal_compatibility_id": 4,
+                  "dv_md_compression": "none"
+                }
+              ]
+            }
+          ],
+          "format": {
+            "filename": "external/ALL-325/Test Jellyfin 1080p DV P8.4.mp4",
+            "nb_streams": 1,
+            "nb_programs": 0,
+            "nb_stream_groups": 0,
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "format_long_name": "QuickTime / MOV",
+            "start_time": "0.000000",
+            "duration": "29.950000",
+            "size": "52743679",
+            "bit_rate": "14088461",
+            "probe_score": 100,
+            "tags": {
+              "major_brand": "isom",
+              "minor_version": "512",
+              "compatible_brands": "isomdby1iso2mp41",
+              "encoder": "Lavf61.1.100"
+            }
+          }
+        },
+        "profile": "P8.4",
+        "url": "https://tor1.mirror.jellyfin.org/test-videos/HDR/Dolby%20Vision/Test%20Jellyfin%201080p%20DV%20P8.4.mp4"
+      }
+    ],
+    "license": "CC BY-SA 4.0; Gnattu / Jellyfin Test Videos",
+    "source": "https://tor1.mirror.jellyfin.org/test-videos/",
+    "notes": "官方校验值已核对；覆盖 P5/P8.1/P8.4。解码与实际 DV 显示输出分别验收。",
+    "color_reference": {
+      "url": "https://tor1.mirror.jellyfin.org/test-videos/SDR/AVC/Test%20Jellyfin%201080p%20AVC%203M.mp4",
+      "sha256": "30f19d65b19f606f5352deb956843692cb6cee9a5bcfb43fce549f94e3bd29ce",
+      "chroma": [
+        0.2967148836279448,
+        0.22621773085778038,
+        0.47706738551427486
+      ],
+      "path": "external/ALL-325/reference-sdr.mp4",
+      "bytes": 11302222
+    }
+  }
+}

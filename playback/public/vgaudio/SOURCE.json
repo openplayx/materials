@@ -1,0 +1,12 @@
+{
+  "source_id": "vgaudio",
+  "name": "VGAudio",
+  "homepage": "https://github.com/Thealexbarney/VGAudio",
+  "repo_url": "https://github.com/Thealexbarney/VGAudio.git",
+  "commit_hash": "9d8f6ea04c83cccccb3dd7851a631bbd53a8dbbe",
+  "license": "MIT",
+  "redistribution": "reference_tool_only",
+  "notes": "Codec library/CLI tool repository without bundled public game audio samples; pinned commit recorded for future sample generation.",
+  "updated_at": "2026-11-26T12:59:18+11:00",
+  "files": []
+}

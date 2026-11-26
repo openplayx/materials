@@ -1,0 +1,28 @@
+{
+  "source_id": "iso-samples",
+  "name": "Typical Disc ISO Samples (DVD-Video, Blu-ray BDMV, Kodi Wiki 3DLR)",
+  "updated_at": "2026-11-26T16:06:10+11:00",
+  "files": [
+    {
+      "filename": "dvd-video.iso",
+      "source": "hdiutil makehybrid from formats/fixtures/advanced/dvd (PAL 16:9 VIDEO_TS)",
+      "bytes": 7782400,
+      "sha256": "428413aea4c94c839fcc877303deda65df677113f8aef5aa32b1b563cfea9075",
+      "created_at": "2026-11-26T16:06:10+11:00"
+    },
+    {
+      "filename": "bluray-bdmv.iso",
+      "source": "hdiutil makehybrid from formats/fixtures/advanced/bluray (UDF 2.50 BDMV)",
+      "bytes": 8327168,
+      "sha256": "d6126980bb3a15a1d0d648aec67e9fb41695d1104c448aa3ea1dde0eeefad01a",
+      "created_at": "2026-11-26T16:06:10+11:00"
+    },
+    {
+      "filename": "3DLR-patterns.iso",
+      "source_url": "https://hometheaterphotos.com/projector2/3DLR-patterns.iso",
+      "bytes": 165871616,
+      "sha256": "9fcd562e6323bf5f169c9fa6062a98a529e29f7a1028424ba66777c2f1696bf4",
+      "downloaded_at": "2026-11-26T16:06:10+11:00"
+    }
+  ]
+}

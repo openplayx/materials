@@ -1,0 +1,77 @@
+{
+  "source_id": "batch12-samples",
+  "name": "Batch 1 (disc/entry/split) & Batch 2 (HD audio & GameCube ADPCM) samples",
+  "updated_at": "2026-11-26T16:20:33+11:00",
+  "files": [
+    {
+      "filename": "dvd-video.img",
+      "source": "copy of iso-samples/dvd-video.iso (.img extension)",
+      "bytes": 7782400,
+      "sha256": "428413aea4c94c839fcc877303deda65df677113f8aef5aa32b1b563cfea9075",
+      "created_at": "2026-11-26T16:20:33+11:00"
+    },
+    {
+      "filename": "dvd-video.nrg",
+      "source": "iso-samples/dvd-video.iso + Nero v2 NER5 footer",
+      "bytes": 7782420,
+      "sha256": "70f4a84a2cf2d74ec9d6e34c41fad028b65e37de58224537a9bdc7cb6ac1cfd7",
+      "created_at": "2026-11-26T16:20:33+11:00"
+    },
+    {
+      "filename": "dvd-video.bin",
+      "source": "copy of iso-samples/dvd-video.iso (2048-byte sector .bin)",
+      "bytes": 7782400,
+      "sha256": "428413aea4c94c839fcc877303deda65df677113f8aef5aa32b1b563cfea9075",
+      "created_at": "2026-11-26T16:20:33+11:00"
+    },
+    {
+      "filename": "dual-audio.bivx",
+      "source": "generated dual-audio MPEG-4/MP3 AVI renamed .bivx",
+      "bytes": 1825878,
+      "sha256": "b1aa3a093c1d319ff6d47c9b96e7080cda91e272465ad05051f675ea82eeb6b1",
+      "created_at": "2026-11-26T16:20:33+11:00"
+    },
+    {
+      "filename": "split-video.mkv.001",
+      "source": "generated 6s H.264/AAC MKV split part 1/2",
+      "bytes": 351488,
+      "sha256": "582073631f2ff27e91a281d9efc7be1d871e59f77381606509f3fc637610fdf7",
+      "created_at": "2026-11-26T16:20:33+11:00"
+    },
+    {
+      "filename": "split-video.mkv.002",
+      "source": "generated 6s H.264/AAC MKV split part 2/2",
+      "bytes": 351488,
+      "sha256": "e4650e542f44f44f6781f24262284ec8f6765e700ac195052348387c1fba5140",
+      "created_at": "2026-11-26T16:20:33+11:00"
+    },
+    {
+      "filename": "pure_lossless_dtshd_ma.mka",
+      "source": "https://samples.ffmpeg.org/ffmpeg-bugs/trac/ticket4619/Pure_Lossless_DTS-HD~stereo-sample.mka",
+      "bytes": 37674390,
+      "sha256": "0109f5b6ec2d5022a8485fdf5608044fce9f778311fa7e6191d1da215135d7e9",
+      "created_at": "2026-11-26T16:20:33+11:00"
+    },
+    {
+      "filename": "dtsx_7.1.4_looped.mka",
+      "source": "remuxed & looped from fate-suite/dts/dtsx_7.1.4_24bit.dts",
+      "bytes": 3509717,
+      "sha256": "1b01cd9c5f08240ba86ac8a4be19b0a1aa6c836a30886dfc030a62bba8745d00",
+      "created_at": "2026-11-26T16:20:33+11:00"
+    },
+    {
+      "filename": "shakespr_looped.adp",
+      "source": "looped 6x from fate-suite/adp/shakespr_partial.adp",
+      "bytes": 196608,
+      "sha256": "b35b75bdbe7bd2d0dc5df71f1886cdac44af08dccc6fc8e875916a746986e79b",
+      "created_at": "2026-11-26T16:20:33+11:00"
+    },
+    {
+      "filename": "tone.afc",
+      "source": "generated 32kHz stereo GameCube ADPCM .afc (4s)",
+      "bytes": 144032,
+      "sha256": "4e4ac33e0d7ee4265fde696b0f992144f020b36b37a83469cf118a823cd330cc",
+      "created_at": "2026-11-26T16:20:33+11:00"
+    }
+  ]
+}

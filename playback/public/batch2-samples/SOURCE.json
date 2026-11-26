@@ -1,0 +1,35 @@
+{
+  "source_id": "batch2-samples",
+  "name": "FFmpeg Public Samples (DTS-HD MA, Dolby Atmos TrueHD, VOX)",
+  "updated_at": "2026-11-26T16:20:33+11:00",
+  "files": [
+    {
+      "filename": "bond_sample_dtshdma.m2ts",
+      "source_url": "https://samples.ffmpeg.org/A-codecs/DTS/bond_sample_dtshdma.m2ts",
+      "bytes": 10485760,
+      "sha256": "501d78c2ba7caec269e2d1981f1bab3138202dcb90b63e84614ee0408ffeaf27",
+      "downloaded_at": "2026-11-26T16:20:33+11:00"
+    },
+    {
+      "filename": "dolby_atmos_truehd_sample.m2ts",
+      "source_url": "https://samples.ffmpeg.org/ffmpeg-bugs/trac/ticket3960/dolby_atmos_truehd_sample.m2ts",
+      "bytes": 50000000,
+      "sha256": "ca63c4121e351b74964067887de728cc6a97f2751e0a07303b4aea2e108c22c3",
+      "downloaded_at": "2026-11-26T16:20:33+11:00"
+    },
+    {
+      "filename": "dolby_atmos_music_demo.mka",
+      "source_url": "https://samples.ffmpeg.org/ffmpeg-bugs/trac/ticket7988/Dolby%20Atmos%20Music%20Demo.mka",
+      "bytes": 33362292,
+      "sha256": "7ea8447cba9d4304b37b72e98101465aa133751b5331d647f69279f6e3506a63",
+      "downloaded_at": "2026-11-26T16:20:33+11:00"
+    },
+    {
+      "filename": "sample.vox",
+      "source_url": "https://samples.ffmpeg.org/A-codecs/sample.vox",
+      "bytes": 17597,
+      "sha256": "b6f8bdd5da375a60afd1f5300257f4aee52cd2ec57ad6934223d7871485e8c76",
+      "downloaded_at": "2026-11-26T16:20:33+11:00"
+    }
+  ]
+}

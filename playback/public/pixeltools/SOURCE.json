@@ -1,0 +1,48 @@
+{
+  "source_id": "pixeltools",
+  "name": "PixelTools Closed Caption Samples",
+  "homepage": "https://embeddedmpeg.pixeltools.com/tech_tip_closed_captioning_formats.html",
+  "repo_url": null,
+  "commit_hash": null,
+  "license": "Public technical demonstration sample (download on demand; do not commit binaries)",
+  "redistribution": "on_demand_only",
+  "notes": "CEA-708 DTV closed captioning regression sample for ALL-321.",
+  "updated_at": "2026-11-26T12:59:18+11:00",
+  "files": [
+    {
+      "filename": "cea708_dtv.mpg",
+      "relpath": "pixeltools/cea708_dtv.mpg",
+      "source_url": "https://embeddedmpeg.pixeltools.com/mpeg/cea708_dtv.mpg",
+      "linear": [
+        "ALL-370",
+        "ALL-321"
+      ],
+      "note": "MPEG-2 DTV stream with EIA/CEA-708 closed captions",
+      "license": "Public technical demonstration sample (download on demand; do not commit binaries)",
+      "commit_hash": null,
+      "http_last_modified": "Sat, 16 Feb 2019 22:45:57 GMT",
+      "http_etag": "\"3de2ac-5820aa79e3340\"",
+      "downloaded_at": "2026-11-26T12:59:18+11:00",
+      "acquired_via": "downloaded",
+      "bytes": 4055724,
+      "sha256": "b925f41aa9d703439526388affcbfe9ab376034c683f3fd40803cdb91e795f49",
+      "probe": {
+        "ok": true,
+        "format_name": "mpegts",
+        "duration_ms": 5005,
+        "video_codec": "mpeg2video",
+        "width": 720,
+        "height": 480,
+        "sar": "8:9",
+        "pix_fmt": "yuv420p",
+        "color_transfer": "smpte170m",
+        "audio_codec": "mp2",
+        "sample_rate": 44100,
+        "channels": 2,
+        "subtitle_codecs": [],
+        "stream_count": 2
+      },
+      "status": "ok"
+    }
+  ]
+}

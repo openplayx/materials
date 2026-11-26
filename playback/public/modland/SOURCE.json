@@ -1,0 +1,12 @@
+{
+  "source_id": "modland",
+  "name": "Modland Module Archive",
+  "homepage": "https://modland.com/pub/modules/",
+  "repo_url": null,
+  "commit_hash": null,
+  "license": "Individual tracker artists (per-file license unverified)",
+  "redistribution": "manual_reference_only",
+  "notes": "Tracker module archive; representative MOD/XM/IT/S3M/MED samples are sourced from libxmp test-dev/data instead.",
+  "updated_at": "2026-11-26T12:59:18+11:00",
+  "files": []
+}

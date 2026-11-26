@@ -1,0 +1,3748 @@
+{
+  "schema_version": 1,
+  "parent_issue": "ALL-209",
+  "purpose": "OpenPlayX media format regression fixtures",
+  "counts": {
+    "external_listed_sample": 1,
+    "needs_sample": 25,
+    "local_media": 74,
+    "external_file": 43,
+    "local_reference": 4,
+    "scenario": 2,
+    "external_downloaded": 1,
+    "local_disc": 2
+  },
+  "validation": "See per-task sample status and package-media playback test reports; probing, package-media playback, and real HDR display output are separate checks.",
+  "tasks": [
+    {
+      "issue": "ALL-210",
+      "category": "video_extension",
+      "format": "ISO",
+      "status": "external_listed_sample",
+      "source_url": "https://kodi.wiki/view/Samples",
+      "sample_name": "3D MVC ISO Sample #1",
+      "notes": "3D 格式样本，先确认许可与未加密状态；仅手工下载。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-210"
+    },
+    {
+      "issue": "ALL-211",
+      "category": "video_extension",
+      "format": "IMG",
+      "status": "needs_sample",
+      "source_url": "https://kodi.wiki/view/Samples",
+      "notes": "真实未加密光盘镜像；不能把任意 .img 当视频。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-211"
+    },
+    {
+      "issue": "ALL-212",
+      "category": "video_extension",
+      "format": "IFO",
+      "status": "needs_sample",
+      "source_url": "https://kodi.wiki/view/Samples",
+      "notes": "完整 VIDEO_TS 目录内的有效 IFO，需配套 VOB/BUP。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-212"
+    },
+    {
+      "issue": "ALL-213",
+      "category": "video_extension",
+      "format": "NRG",
+      "status": "needs_sample",
+      "source_url": "https://kodi.wiki/view/Samples",
+      "notes": "真实 Nero 镜像，确认所含媒体和无加密。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-213"
+    },
+    {
+      "issue": "ALL-214",
+      "category": "video_extension",
+      "format": "BIN",
+      "status": "needs_sample",
+      "source_url": "https://kodi.wiki/view/Samples",
+      "notes": "需配套 CUE 或已明确结构的光盘映像，任意二进制不是媒体。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-214"
+    },
+    {
+      "issue": "ALL-215",
+      "category": "video_extension",
+      "format": "ASF",
+      "path": "fixtures/video/asf.asf",
+      "sha256": "464d470cf49ae5a251877a18efea0555e93313e00ac36a53517e2825073cbe82",
+      "bytes": 160741,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "wmv2",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "asf",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-215"
+    },
+    {
+      "issue": "ALL-216",
+      "category": "video_extension",
+      "format": "RM",
+      "path": "fixtures/video/real.rm",
+      "sha256": "825bbcb994a59b2dff8da889d948d43babc66afd26b4eadb77b98e16f586cf85",
+      "bytes": 160886,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "rv20",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "rm",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-216"
+    },
+    {
+      "issue": "ALL-217",
+      "category": "video_extension",
+      "format": "DIVX",
+      "path": "fixtures/video/divx.divx",
+      "sha256": "7ed2dd6af7d20b06d9c1227bfe429a931562019566cf94726564ae07b5f0e3f3",
+      "bytes": 161866,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mpeg4",
+            "profile": "Simple Profile",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "avi",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。 AVI 封装与对应 FourCC；不是专有扩展特性全集。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-217"
+    },
+    {
+      "issue": "ALL-218",
+      "category": "video_extension",
+      "format": "XVID",
+      "path": "fixtures/video/xvid.xvid",
+      "sha256": "2cde7221e739716548c2026934272062014253c6fc6e771296485c44228451af",
+      "bytes": 120530,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mpeg4",
+            "profile": "Simple Profile",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "avi",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。 AVI 封装与对应 FourCC；不是专有扩展特性全集。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-218"
+    },
+    {
+      "issue": "ALL-219",
+      "category": "video_extension",
+      "format": "BIVX",
+      "status": "needs_sample",
+      "source_url": "https://samples.ffmpeg.org/allsamples.txt",
+      "notes": "需确认实际格式及合法来源；AAX/MOGG 不绕过 DRM 或加密。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-219"
+    },
+    {
+      "issue": "ALL-220",
+      "category": "video_extension",
+      "format": "QT",
+      "path": "fixtures/video/quicktime.qt",
+      "sha256": "057994c751934c6a3129976f54b6943c08ff32f8338131b36d6f2f565722e404",
+      "bytes": 265981,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "profile": "Constrained Baseline",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-220"
+    },
+    {
+      "issue": "ALL-221",
+      "category": "video_extension",
+      "format": "M2T",
+      "path": "fixtures/video/transport.m2t",
+      "sha256": "ef701fbff6d9cc438f6c2f601a4add820a3c3ffc15e97bf34b3bb2bb49fb65ee",
+      "bytes": 178412,
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "mpeg2video",
+                "profile": "Main",
+                "codec_type": "video",
+                "width": 320,
+                "height": 240,
+                "pix_fmt": "yuv420p",
+                "side_data_list": [
+                  {}
+                ]
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mpeg2video",
+            "profile": "Main",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mpegts",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-221"
+    },
+    {
+      "issue": "ALL-222",
+      "category": "video_extension",
+      "format": "M2V",
+      "path": "fixtures/video/mpeg2.m2v",
+      "sha256": "895c0577dd15c3d4bf9c14128a0db62cb284214a766e988b82771918790fff4f",
+      "bytes": 155404,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mpeg2video",
+            "profile": "Main",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mpegvideo"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-222"
+    },
+    {
+      "issue": "ALL-223",
+      "category": "video_extension",
+      "format": "TP",
+      "path": "fixtures/video/transport.tp",
+      "sha256": "ef701fbff6d9cc438f6c2f601a4add820a3c3ffc15e97bf34b3bb2bb49fb65ee",
+      "bytes": 178412,
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "mpeg2video",
+                "profile": "Main",
+                "codec_type": "video",
+                "width": 320,
+                "height": 240,
+                "pix_fmt": "yuv420p",
+                "side_data_list": [
+                  {}
+                ]
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mpeg2video",
+            "profile": "Main",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mpegts",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。 该后缀为容器/编码别名场景，ALAC 采用 MP4 容器，TP 采用 MPEG-TS；并非独立封装标准。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-223"
+    },
+    {
+      "issue": "ALL-224",
+      "category": "video_extension",
+      "format": "REC",
+      "status": "needs_sample",
+      "source_url": "https://samples.ffmpeg.org/allsamples.txt",
+      "notes": "Topfield/其他录制格式的实际 .rec 样本；按真实后缀筛选，再验证编码和完整性。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-224"
+    },
+    {
+      "issue": "ALL-225",
+      "category": "video_extension",
+      "format": "PVA",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/demux.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/pva/PVA_test-partial.pva",
+          "filename": "PVA_test-partial.pva"
+        }
+      ],
+      "notes": "上游 FATE 回归文件；远端二进制未在本环境下载或探测。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-225"
+    },
+    {
+      "issue": "ALL-226",
+      "category": "video_extension",
+      "format": "TY",
+      "status": "needs_sample",
+      "source_url": "https://samples.ffmpeg.org/allsamples.txt",
+      "notes": "TiVo 的实际 .ty 样本；按真实后缀筛选，再验证编码和完整性。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-226"
+    },
+    {
+      "issue": "ALL-227",
+      "category": "video_extension",
+      "format": "DVR-MS",
+      "status": "external_file",
+      "source_url": "https://samples.ffmpeg.org/dvr_ms/",
+      "files": [
+        {
+          "url": "https://samples.ffmpeg.org/dvr_ms/SS2.dvr-ms",
+          "filename": "SS2.dvr-ms"
+        }
+      ],
+      "notes": "目录中列出的真实文件名；未下载验证，可能是边界/截断样本。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-227"
+    },
+    {
+      "issue": "ALL-228",
+      "category": "video_extension",
+      "format": "WTV",
+      "path": "fixtures/video/tv.wtv",
+      "sha256": "c9ed49a5542fd6aa3fa751ab4c159b22aa441e17dbf52709d07cca065b9f6b13",
+      "bytes": 196608,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mpeg2video",
+            "profile": "Main",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "wtv",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-228"
+    },
+    {
+      "issue": "ALL-229",
+      "category": "video_extension",
+      "format": "MXF",
+      "path": "fixtures/video/professional.mxf",
+      "sha256": "1d7bb0d99c8327526d8063a6f0a407928e3aeaf5959583440afd18f6f826037f",
+      "bytes": 967225,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mpeg2video",
+            "profile": "Main",
+            "codec_type": "video",
+            "width": 720,
+            "height": 576,
+            "pix_fmt": "yuv420p",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mxf",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-229"
+    },
+    {
+      "issue": "ALL-230",
+      "category": "video_extension",
+      "format": "DV",
+      "path": "fixtures/video/pal.dv",
+      "sha256": "0748322871f92278cb6b627ee0af86633b22653a4eed818536c535a027d9487a",
+      "bytes": 10800000,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "dvvideo",
+            "codec_type": "video",
+            "width": 720,
+            "height": 576,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "dv",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-230"
+    },
+    {
+      "issue": "ALL-231",
+      "category": "video_extension",
+      "format": "001",
+      "status": "needs_sample",
+      "source_url": null,
+      "notes": "实际分卷集及其完整性验证；单个 .001 不是可播放格式。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-231"
+    },
+    {
+      "issue": "ALL-232",
+      "category": "video_extension",
+      "format": "3G2",
+      "path": "fixtures/video/mobile.3g2",
+      "sha256": "f79481420db958dbf19e0fe858c11e90edeb0241df4fbdd6df9131a25ed30c5b",
+      "bytes": 155241,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mpeg4",
+            "profile": "Simple Profile",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-232"
+    },
+    {
+      "issue": "ALL-233",
+      "category": "video_extension",
+      "format": "AMV",
+      "path": "fixtures/video/player.amv",
+      "sha256": "41bdcf0032cc2328dab7ad0a86245694ec64040480154fd9ddc0d2785b3ac90b",
+      "bytes": 278442,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "amv",
+            "profile": "192",
+            "codec_type": "video",
+            "width": 160,
+            "height": 120,
+            "pix_fmt": "yuvj420p",
+            "color_space": "bt470bg"
+          },
+          {
+            "codec_name": "adpcm_ima_amv",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "avi"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-233"
+    },
+    {
+      "issue": "ALL-234",
+      "category": "video_extension",
+      "format": "ASX",
+      "path": "fixtures/reference/test.asx",
+      "sha256": "1b8c9f397906ff8f576ff43d64949a2bfd6dcc0c3902fafdef67bc756ce1a4b7",
+      "bytes": 129,
+      "status": "local_reference",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "启动本地 HTTP server 后测试引用解析；不能视为独立媒体。",
+      "companion": "fixtures/common/baseline.mp4",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-234"
+    },
+    {
+      "issue": "ALL-235",
+      "category": "video_extension",
+      "format": "F4V",
+      "path": "fixtures/video/flash.f4v",
+      "sha256": "68bf3c0d2e319aab280435e57bbc808c8ff93f48b685afd638d64e4967176c67",
+      "bytes": 266014,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "profile": "Constrained Baseline",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-235"
+    },
+    {
+      "issue": "ALL-236",
+      "category": "video_extension",
+      "format": "FLI",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/video.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/fli/fli-engines.fli",
+          "filename": "fli-engines.fli"
+        }
+      ],
+      "notes": "上游 FATE 回归文件；远端二进制未在本环境下载或探测。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-236"
+    },
+    {
+      "issue": "ALL-237",
+      "category": "video_extension",
+      "format": "MK3D",
+      "path": "fixtures/video/stereo.mk3d",
+      "sha256": "18a1d26d43f460b0125cb2874d68190fbdc915c5c5bee89128ea65206886a483",
+      "bytes": 527489,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "profile": "Constrained Baseline",
+            "codec_type": "video",
+            "width": 640,
+            "height": 240,
+            "pix_fmt": "yuv420p",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "matroska,webm",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-237"
+    },
+    {
+      "issue": "ALL-238",
+      "category": "video_extension",
+      "format": "MPE",
+      "path": "fixtures/video/mpeg.mpe",
+      "sha256": "e10fb4defb6e21ace09d1d1f21f56938aa98fd84658efc09fe616c54be61f255",
+      "bytes": 155648,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mpeg1video",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mpeg",
+          "duration": "2.980000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-238"
+    },
+    {
+      "issue": "ALL-239",
+      "category": "video_extension",
+      "format": "NSV",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/demux.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/nsv/witchblade-51kbps.nsv",
+          "filename": "witchblade-51kbps.nsv"
+        }
+      ],
+      "notes": "上游 FATE 回归文件；远端二进制未在本环境下载或探测。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-239"
+    },
+    {
+      "issue": "ALL-240",
+      "category": "video_extension",
+      "format": "NUV",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/video.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/nuv/Today.nuv",
+          "filename": "Today.nuv"
+        }
+      ],
+      "notes": "上游 FATE 回归文件；远端二进制未在本环境下载或探测。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-240"
+    },
+    {
+      "issue": "ALL-241",
+      "category": "video_extension",
+      "format": "OGM",
+      "status": "external_file",
+      "source_url": "https://samples.ffmpeg.org/ogg/",
+      "files": [
+        {
+          "url": "https://samples.ffmpeg.org/ogg/mpeg-in-ogm.ogm",
+          "filename": "mpeg-in-ogm.ogm"
+        }
+      ],
+      "notes": "目录中列出的真实文件名；未下载验证，可能是边界/截断样本。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-241"
+    },
+    {
+      "issue": "ALL-242",
+      "category": "video_extension",
+      "format": "OGV",
+      "path": "fixtures/video/theora.ogv",
+      "sha256": "2512c29519b29e2fbe5f66574475694e42679daad64489ef19e921eb72240bd3",
+      "bytes": 82870,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "theora",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "ogg",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-242"
+    },
+    {
+      "issue": "ALL-243",
+      "category": "video_extension",
+      "format": "SVQ3",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/qt.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/svq3/Vertical400kbit.sorenson3.mov",
+          "filename": "Vertical400kbit.sorenson3.mov"
+        }
+      ],
+      "notes": "真实编码样本，原始封装后缀并非任务指定后缀；不可直接将编码覆盖等同于扩展名支持。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": true,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-243"
+    },
+    {
+      "issue": "ALL-244",
+      "category": "video_extension",
+      "format": "VIV",
+      "status": "external_file",
+      "source_url": "https://samples.ffmpeg.org/vivo/vivo2/",
+      "files": [
+        {
+          "url": "https://samples.ffmpeg.org/vivo/vivo2/s2short1.viv",
+          "filename": "s2short1.viv"
+        }
+      ],
+      "notes": "目录中列出的真实文件名；未下载验证，可能是边界/截断样本。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-244"
+    },
+    {
+      "issue": "ALL-245",
+      "category": "video_extension",
+      "format": "VP3",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/vpx.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/vp3/vp31.avi",
+          "filename": "vp31.avi"
+        }
+      ],
+      "notes": "真实编码样本，原始封装后缀并非任务指定后缀；不可直接将编码覆盖等同于扩展名支持。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": true,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-245"
+    },
+    {
+      "issue": "ALL-246",
+      "category": "video_extension",
+      "format": "STRM",
+      "path": "fixtures/reference/test.strm",
+      "sha256": "6a8e0adb91379bf40e34bd0358f97b3f01b45af5a6920fc79acd54ac93622bbd",
+      "bytes": 51,
+      "status": "local_reference",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "启动本地 HTTP server 后测试引用解析；不能视为独立媒体。",
+      "companion": "fixtures/common/baseline.mp4",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-246"
+    },
+    {
+      "issue": "ALL-247",
+      "category": "audio_extension",
+      "format": "ALAC",
+      "path": "fixtures/audio/lossless.alac",
+      "sha256": "12fcf7635d1637ef6b6f3d3fb86d64dd5a4adf4a87beef548bab9a30b2c6635d",
+      "bytes": 57585,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "alac",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。 该后缀为容器/编码别名场景，ALAC 采用 MP4 容器，TP 采用 MPEG-TS；并非独立封装标准。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-247"
+    },
+    {
+      "issue": "ALL-248",
+      "category": "audio_extension",
+      "format": "DSF",
+      "path": "fixtures/audio/tone.dsf",
+      "sha256": "fcb033c4d9f855f6d5210aa0d37249cfe3b6a0447cb06f4786c4b7f85cb080ed",
+      "bytes": 2117724,
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "dsd_lsbf_planar",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "dsf",
+          "duration": "6.002358"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-248"
+    },
+    {
+      "issue": "ALL-249",
+      "category": "audio_extension",
+      "format": "WV",
+      "path": "fixtures/audio/lossless.wv",
+      "sha256": "803525f662d212ddbbc815fea6b94a9525b634e791c98f17ac717fda7a1ffdf7",
+      "bytes": 68540,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "wavpack",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "wv",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-249"
+    },
+    {
+      "issue": "ALL-250",
+      "category": "audio_extension",
+      "format": "MKA",
+      "path": "fixtures/audio/audio.mka",
+      "sha256": "7ac7d81d0523545c583c617c0768863a05f74e7f978965b0e8406c15c198d78f",
+      "bytes": 40118,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "flac",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "matroska,webm",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-250"
+    },
+    {
+      "issue": "ALL-251",
+      "category": "audio_extension",
+      "format": "SHN",
+      "status": "external_file",
+      "source_url": "https://fate-suite.ffmpeg.org/lossless-audio/",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/lossless-audio/luckynight-partial.shn",
+          "filename": "luckynight-partial.shn"
+        }
+      ],
+      "notes": "",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-251"
+    },
+    {
+      "issue": "ALL-252",
+      "category": "audio_extension",
+      "format": "MAC",
+      "status": "external_file",
+      "source_url": "https://fate-suite.ffmpeg.org/lossless-audio/",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/lossless-audio/NoLegacy-cut.ape",
+          "filename": "NoLegacy-cut.ape"
+        }
+      ],
+      "notes": "Monkey’s Audio .ape 实际编码样本；.mac 是后缀兼容测试，需要单独确认别名语义。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": true,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-252"
+    },
+    {
+      "issue": "ALL-253",
+      "category": "audio_extension",
+      "format": "RF64",
+      "path": "fixtures/audio/large_header.rf64",
+      "sha256": "f9766e26a88275add48333a2e7fba59b00beadfd3ccb36c21ae69ff555e4b331",
+      "bytes": 288114,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16le",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "wav",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-253"
+    },
+    {
+      "issue": "ALL-254",
+      "category": "audio_extension",
+      "format": "AC3",
+      "path": "fixtures/audio/dolby.ac3",
+      "sha256": "d5bf3022e71a302e426db032db043d18c307181d142e46c9b37056656bdbeae7",
+      "bytes": 36096,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "ac3",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "ac3",
+          "duration": "3.008000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-254"
+    },
+    {
+      "issue": "ALL-255",
+      "category": "audio_extension",
+      "format": "EAC3",
+      "path": "fixtures/audio/dolby.eac3",
+      "sha256": "1dffc7664a4ad4be94ff09d1efe7c3f7290b758a2b46733f87fa59f8d9d141d2",
+      "bytes": 36096,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "eac3",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "eac3",
+          "duration": "3.008000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-255"
+    },
+    {
+      "issue": "ALL-256",
+      "category": "audio_extension",
+      "format": "EC3",
+      "path": "fixtures/audio/dolby.ec3",
+      "sha256": "1dffc7664a4ad4be94ff09d1efe7c3f7290b758a2b46733f87fa59f8d9d141d2",
+      "bytes": 36096,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "eac3",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "eac3",
+          "duration": "3.008000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-256"
+    },
+    {
+      "issue": "ALL-257",
+      "category": "audio_extension",
+      "format": "DTS",
+      "path": "fixtures/audio/dts.dts",
+      "sha256": "4e84221b453ee5cfea34ad4f4063bb01a3b400c9fe7d6f05c2fb7c5101074b45",
+      "bytes": 531288,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "dts",
+            "profile": "DTS",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "dts",
+          "duration": "3.011833"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-257"
+    },
+    {
+      "issue": "ALL-258",
+      "category": "audio_extension",
+      "format": "MP2",
+      "path": "fixtures/audio/layer2.mp2",
+      "sha256": "57d0eb074a886a7e3302dd876364a43abe81a7a1448b53a8649825d2d2fdf182",
+      "bytes": 144000,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp2",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-258"
+    },
+    {
+      "issue": "ALL-259",
+      "category": "audio_extension",
+      "format": "MPA",
+      "path": "fixtures/audio/layer2.mpa",
+      "sha256": "57d0eb074a886a7e3302dd876364a43abe81a7a1448b53a8649825d2d2fdf182",
+      "bytes": 144000,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp2",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-259"
+    },
+    {
+      "issue": "ALL-260",
+      "category": "audio_extension",
+      "format": "OGA",
+      "path": "fixtures/audio/vorbis.oga",
+      "sha256": "9c5be3f7ff6c0fa30f0195899ee6709dce28192a778ae45179f3bdf96971124c",
+      "bytes": 9501,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "ogg",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-260"
+    },
+    {
+      "issue": "ALL-261",
+      "category": "audio_extension",
+      "format": "AIF",
+      "path": "fixtures/audio/pcm.aif",
+      "sha256": "43e2774096551b2ab3ed424d8508f4d5578c42a1a7e207c3fd6383ea8abfae6a",
+      "bytes": 288054,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16be",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "aiff",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-261"
+    },
+    {
+      "issue": "ALL-262",
+      "category": "audio_extension",
+      "format": "AIFC",
+      "path": "fixtures/audio/compressed.aifc",
+      "sha256": "fcf81c8881b1faa4f286baec3c0c8dff842a2ab1adb7872153918118034d960a",
+      "bytes": 144072,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_mulaw",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "aiff",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-262"
+    },
+    {
+      "issue": "ALL-263",
+      "category": "audio_extension",
+      "format": "AU",
+      "path": "fixtures/audio/sun.au",
+      "sha256": "bcf312e5769f4d3baa49e0bc52748e09c35d72f9476ccbfbca7f8ee882825f76",
+      "bytes": 288032,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16be",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "au",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-263"
+    },
+    {
+      "issue": "ALL-264",
+      "category": "audio_extension",
+      "format": "AMR",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/amrnb.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/amrnb/4.75k.amr",
+          "filename": "4.75k.amr"
+        }
+      ],
+      "notes": "上游 FATE 回归文件；远端二进制未在本环境下载或探测。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-264"
+    },
+    {
+      "issue": "ALL-265",
+      "category": "audio_extension",
+      "format": "AWB",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/amrwb.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/amrwb/seed-6k60.awb",
+          "filename": "seed-6k60.awb"
+        }
+      ],
+      "notes": "上游 FATE 回归文件；远端二进制未在本环境下载或探测。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-265"
+    },
+    {
+      "issue": "ALL-266",
+      "category": "audio_extension",
+      "format": "RA",
+      "path": "fixtures/audio/real.ra",
+      "sha256": "a4ca18d8a6970f6935515382b33cfcaa3a343ea949e4dd50310af7a16c36ee0d",
+      "bytes": 5099,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "ra_144",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "rm",
+          "duration": "0.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-266"
+    },
+    {
+      "issue": "ALL-267",
+      "category": "audio_extension",
+      "format": "MPC",
+      "status": "external_file",
+      "source_url": "https://fate-suite.ffmpeg.org/musepack/",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/musepack/inside-mp7.mpc",
+          "filename": "inside-mp7.mpc"
+        }
+      ],
+      "notes": "Musepack 实际编码样本。MPP/MP+ 仅在核实后缀别名后另作识别测试。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-267"
+    },
+    {
+      "issue": "ALL-268",
+      "category": "audio_extension",
+      "format": "MPP",
+      "status": "external_file",
+      "source_url": "https://fate-suite.ffmpeg.org/musepack/",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/musepack/inside-mp7.mpc",
+          "filename": "inside-mp7.mpc"
+        }
+      ],
+      "notes": "Musepack 实际编码样本。MPP/MP+ 仅在核实后缀别名后另作识别测试。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": true,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-268"
+    },
+    {
+      "issue": "ALL-269",
+      "category": "audio_extension",
+      "format": "MP+",
+      "status": "external_file",
+      "source_url": "https://fate-suite.ffmpeg.org/musepack/",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/musepack/inside-mp7.mpc",
+          "filename": "inside-mp7.mpc"
+        }
+      ],
+      "notes": "Musepack 实际编码样本。MPP/MP+ 仅在核实后缀别名后另作识别测试。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": true,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-269"
+    },
+    {
+      "issue": "ALL-270",
+      "category": "audio_extension",
+      "format": "GSM",
+      "path": "fixtures/audio/phone.gsm",
+      "sha256": "6e84a44b928ff15720d450287c18c660e163b7307a1e28420b94fce82ef9f478",
+      "bytes": 4950,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "gsm",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "gsm",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-270"
+    },
+    {
+      "issue": "ALL-271",
+      "category": "audio_extension",
+      "format": "VOX",
+      "status": "needs_sample",
+      "source_url": "https://samples.ffmpeg.org/allsamples.txt",
+      "notes": "需确认实际格式及合法来源；AAX/MOGG 不绕过 DRM 或加密。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-271"
+    },
+    {
+      "issue": "ALL-272",
+      "category": "audio_extension",
+      "format": "3GP",
+      "path": "fixtures/audio/voice.3gp",
+      "sha256": "b77aa1e129a4b7bb937d6b9912c4c839ed21daca03ccb3fd2f3f02ee7c6559b5",
+      "bytes": 27598,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "profile": "LC",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-272"
+    },
+    {
+      "issue": "ALL-273",
+      "category": "audio_extension",
+      "format": "AA",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/demux.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/aa/bush.aa",
+          "filename": "bush.aa"
+        }
+      ],
+      "notes": "上游 FATE 回归文件；远端二进制未在本环境下载或探测。 AA 仅用于容器识别/合法可播放性验证，不绕过 DRM。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-273"
+    },
+    {
+      "issue": "ALL-274",
+      "category": "audio_extension",
+      "format": "AAX",
+      "status": "needs_sample",
+      "source_url": "https://samples.ffmpeg.org/allsamples.txt",
+      "notes": "需确认实际格式及合法来源；AAX/MOGG 不绕过 DRM 或加密。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-274"
+    },
+    {
+      "issue": "ALL-275",
+      "category": "audio_extension",
+      "format": "M4B",
+      "path": "fixtures/audio/book.m4b",
+      "sha256": "5a088747a67e137a5e1a3c46e15609107ec9a86fade11723df132006a327e243",
+      "bytes": 27695,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "profile": "LC",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-275"
+    },
+    {
+      "issue": "ALL-276",
+      "category": "audio_extension",
+      "format": "MOD",
+      "path": "fixtures/audio/tone.mod",
+      "sha256": "84898c482d52f723b9af4dbbf0b53c7c953dc740e40eeac883a80016b1379f6e",
+      "bytes": 2172,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_f32le",
+            "codec_type": "audio",
+            "channels": 2
+          }
+        ],
+        "format": {
+          "format_name": "libopenmpt",
+          "duration": "7.680000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-276"
+    },
+    {
+      "issue": "ALL-285",
+      "category": "test_framework",
+      "format": "单格式测试矩阵与素材清单",
+      "status": "scenario",
+      "path": "manifest.json",
+      "notes": "清单自身是测试框架输入，不是媒体文件。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-285"
+    },
+    {
+      "issue": "ALL-286",
+      "category": "video_codec",
+      "format": "MPEG-2",
+      "path": "fixtures/video/mpeg2.mpg",
+      "sha256": "7036f70e68c6b7d33f0ecc3a1d0f22a6973980c86bf285c0859b3599ee301a79",
+      "bytes": 157696,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mpeg2video",
+            "profile": "Main",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p",
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "format_name": "mpeg",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-286"
+    },
+    {
+      "issue": "ALL-287",
+      "category": "video_codec",
+      "format": "MPEG-4 SP",
+      "path": "fixtures/video/mpeg4-sp.avi",
+      "sha256": "594703e7efc4f9ef93ba744ad610e86cd38f0841daa961e8a114dfa072bd42cd",
+      "bytes": 161866,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mpeg4",
+            "profile": "Simple Profile",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "avi",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-287"
+    },
+    {
+      "issue": "ALL-288",
+      "category": "video_codec",
+      "format": "MPEG-4 ASP",
+      "path": "fixtures/video/mpeg4-asp.avi",
+      "sha256": "1b6713541e561ac8754f171ecaaf2eadfad625fb0c3bdc704c7be3bad6607503",
+      "bytes": 183608,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mpeg4",
+            "profile": "Advanced Simple Profile",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "avi",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-288"
+    },
+    {
+      "issue": "ALL-289",
+      "category": "video_codec",
+      "format": "H.264 8bit",
+      "path": "fixtures/video/h264-8.mp4",
+      "sha256": "32c909b5da0003b8d5c698668f609269fc4776bffa1e8fd33cd6649633e6d621",
+      "bytes": 266034,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "profile": "Constrained Baseline",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-289"
+    },
+    {
+      "issue": "ALL-290",
+      "category": "video_codec",
+      "format": "H.264 10bit",
+      "path": "fixtures/video/h264-10.mp4",
+      "sha256": "95a8f6b1c287903c55dfc74e85a8b1d7c6b24b77afdd77235550aced42cd63ec",
+      "bytes": 264488,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "profile": "High 10",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p10le"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-290"
+    },
+    {
+      "issue": "ALL-291",
+      "category": "video_codec",
+      "format": "H.265 8bit",
+      "path": "fixtures/video/hevc-8.mp4",
+      "sha256": "1445c9378fdd30d69988fe07753524291935d14e3c17c150dd053de2e40b88a0",
+      "bytes": 89501,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "hevc",
+            "profile": "Main",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-291"
+    },
+    {
+      "issue": "ALL-292",
+      "category": "video_codec",
+      "format": "H.265 10bit",
+      "path": "fixtures/video/hevc-10.mp4",
+      "sha256": "3d7244c309fb44e9722f8ce0bc23447b6c511dacf7ad9d2707850a88744ab888",
+      "bytes": 89653,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "hevc",
+            "profile": "Main 10",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p10le"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-292"
+    },
+    {
+      "issue": "ALL-293",
+      "category": "video_codec",
+      "format": "VP8",
+      "path": "fixtures/video/vp8.webm",
+      "sha256": "a91c19b4d3e959f6a82b03488c1251b3a5d9014752bef4ab45d48b25bbbcf37a",
+      "bytes": 95079,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vp8",
+            "profile": "0",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "matroska,webm",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-293"
+    },
+    {
+      "issue": "ALL-294",
+      "category": "video_codec",
+      "format": "VP9",
+      "path": "fixtures/video/vp9.webm",
+      "sha256": "3bfbbee08b70b4e541441a519b74df9907b19ca59dcd67051ea45469226e33dd",
+      "bytes": 160593,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "profile": "Profile 0",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "matroska,webm",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-294"
+    },
+    {
+      "issue": "ALL-295",
+      "category": "video_codec",
+      "format": "AV1",
+      "path": "fixtures/video/av1.webm",
+      "sha256": "c9b953c2c5b3ed1755f812baab0d55f0c09224e6b9d0a6028e8b2e6c474b6b6d",
+      "bytes": 45878,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "av1",
+            "profile": "Main",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "matroska,webm",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-295"
+    },
+    {
+      "issue": "ALL-296",
+      "category": "video_codec",
+      "format": "VC-1",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/microsoft.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/vc1/SA00040.vc1",
+          "filename": "SA00040.vc1"
+        }
+      ],
+      "notes": "上游 FATE 回归文件；远端二进制未在本环境下载或探测。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-296"
+    },
+    {
+      "issue": "ALL-297",
+      "category": "video_codec",
+      "format": "RealVideo",
+      "path": "fixtures/video/realvideo.rm",
+      "sha256": "825bbcb994a59b2dff8da889d948d43babc66afd26b4eadb77b98e16f586cf85",
+      "bytes": 160886,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "rv20",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "rm",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-297"
+    },
+    {
+      "issue": "ALL-298",
+      "category": "audio_codec",
+      "format": "MP3",
+      "path": "fixtures/audio/mp3.mp3",
+      "sha256": "5c2c22063662ef7be5b7cc5bb3770408c5b6e889b5c1db584b53e48912b48ab1",
+      "bytes": 24428,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "mp3",
+          "duration": "3.024000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-298"
+    },
+    {
+      "issue": "ALL-299",
+      "category": "audio_codec",
+      "format": "AAC",
+      "path": "fixtures/audio/aac.m4a",
+      "sha256": "5a088747a67e137a5e1a3c46e15609107ec9a86fade11723df132006a327e243",
+      "bytes": 27695,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "profile": "LC",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-299"
+    },
+    {
+      "issue": "ALL-300",
+      "category": "audio_codec",
+      "format": "FLAC",
+      "path": "fixtures/audio/flac.flac",
+      "sha256": "f6523cf314c91441f21845e5a46e6c00dfc1e7ce9a68d59d60d0571b56ba2fac",
+      "bytes": 47586,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "flac",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "flac",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-300"
+    },
+    {
+      "issue": "ALL-301",
+      "category": "audio_codec",
+      "format": "ALAC",
+      "path": "fixtures/audio/alac.m4a",
+      "sha256": "12fcf7635d1637ef6b6f3d3fb86d64dd5a4adf4a87beef548bab9a30b2c6635d",
+      "bytes": 57585,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "alac",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-301"
+    },
+    {
+      "issue": "ALL-302",
+      "category": "audio_codec",
+      "format": "Vorbis",
+      "path": "fixtures/audio/vorbis.ogg",
+      "sha256": "fe9afbdd2b139f62c484f6bf82aa408523783e5b2286143a1776844bed4e482a",
+      "bytes": 9501,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "vorbis",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "ogg",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-302"
+    },
+    {
+      "issue": "ALL-303",
+      "category": "audio_codec",
+      "format": "Opus",
+      "path": "fixtures/audio/opus.opus",
+      "sha256": "333f4dec9cccc7e4c13330033a611b47eb1fc6bdc9bcc71a16011ee24d95035a",
+      "bytes": 28788,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "opus",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "ogg",
+          "duration": "3.006500"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-303"
+    },
+    {
+      "issue": "ALL-304",
+      "category": "audio_codec",
+      "format": "AC3",
+      "path": "fixtures/audio/dolby.ac3",
+      "sha256": "d5bf3022e71a302e426db032db043d18c307181d142e46c9b37056656bdbeae7",
+      "bytes": 36096,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "ac3",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "ac3",
+          "duration": "3.008000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-304"
+    },
+    {
+      "issue": "ALL-305",
+      "category": "audio_codec",
+      "format": "EAC3",
+      "path": "fixtures/audio/dolby.eac3",
+      "sha256": "1dffc7664a4ad4be94ff09d1efe7c3f7290b758a2b46733f87fa59f8d9d141d2",
+      "bytes": 36096,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "eac3",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "eac3",
+          "duration": "3.008000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-305"
+    },
+    {
+      "issue": "ALL-306",
+      "category": "audio_codec",
+      "format": "DTS",
+      "path": "fixtures/audio/dts.dts",
+      "sha256": "4e84221b453ee5cfea34ad4f4063bb01a3b400c9fe7d6f05c2fb7c5101074b45",
+      "bytes": 531288,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "dts",
+            "profile": "DTS",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "dts",
+          "duration": "3.011833"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-306"
+    },
+    {
+      "issue": "ALL-307",
+      "category": "audio_codec",
+      "format": "TrueHD",
+      "path": "fixtures/audio/truehd.thd",
+      "sha256": "8a084dfcc9efbdd83c20a7f20cb2878a4eac931e4393d98416e2f42ced87fc02",
+      "bytes": 102406,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "truehd",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "truehd"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。 基础合成音频不代表多声道直通；另用 FATE 5.1 样本验证。",
+      "recommended_source": "https://fate-suite.ffmpeg.org/lossless-audio/truehd_5.1.raw",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-307"
+    },
+    {
+      "issue": "ALL-308",
+      "category": "audio_codec",
+      "format": "DTS-HD MA",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/dca.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/dts/master_audio_7.1_24bit.dts",
+          "filename": "master_audio_7.1_24bit.dts"
+        }
+      ],
+      "notes": "上游 FATE 回归文件；远端二进制未在本环境下载或探测。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-308"
+    },
+    {
+      "issue": "ALL-309",
+      "category": "audio_codec",
+      "format": "Dolby Atmos",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/truehd.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/truehd/atmos.thd",
+          "filename": "atmos.thd"
+        }
+      ],
+      "notes": "上游 FATE 回归文件；远端二进制未在本环境下载或探测。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-309"
+    },
+    {
+      "issue": "ALL-310",
+      "category": "audio_codec",
+      "format": "DTS:X",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/dca.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/dts/dtsx_7.1.4_24bit.dts",
+          "filename": "dtsx_7.1.4_24bit.dts"
+        }
+      ],
+      "notes": "上游 FATE 回归文件；远端二进制未在本环境下载或探测。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-310"
+    },
+    {
+      "issue": "ALL-311",
+      "category": "subtitle",
+      "format": "SRT",
+      "path": "fixtures/subtitle/baseline.srt",
+      "sha256": "2da78d16c2fc05bc61b0746e92d666afb608c52f86cec5294711d957ca7ceaa9",
+      "bytes": 101,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "subrip",
+            "codec_type": "subtitle"
+          }
+        ],
+        "format": {
+          "format_name": "srt"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "companion": "fixtures/common/baseline.mp4",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-311"
+    },
+    {
+      "issue": "ALL-312",
+      "category": "subtitle",
+      "format": "ASS",
+      "path": "fixtures/subtitle/baseline.ass",
+      "sha256": "abe42c6a3881bb74e862b4dcbeb633c47ffb904f2d421268ea63d5ca30240106",
+      "bytes": 717,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "ass",
+            "codec_type": "subtitle"
+          }
+        ],
+        "format": {
+          "format_name": "ass"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "companion": "fixtures/common/baseline.mp4",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-312"
+    },
+    {
+      "issue": "ALL-313",
+      "category": "subtitle",
+      "format": "SSA",
+      "path": "fixtures/subtitle/baseline.ssa",
+      "sha256": "45de168ace3f7682e3ed57f071fd142a93398c75c0b938065de45cf180b24c84",
+      "bytes": 472,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "ass",
+            "codec_type": "subtitle"
+          }
+        ],
+        "format": {
+          "format_name": "ass"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "companion": "fixtures/common/baseline.mp4",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-313"
+    },
+    {
+      "issue": "ALL-314",
+      "category": "subtitle",
+      "format": "WebVTT",
+      "path": "fixtures/subtitle/baseline.vtt",
+      "sha256": "47b7711c89c2595b968b7406822d00a79fff88330c5ea70678922291cb350b15",
+      "bytes": 105,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "webvtt",
+            "codec_type": "subtitle"
+          }
+        ],
+        "format": {
+          "format_name": "webvtt"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "companion": "fixtures/common/baseline.mp4",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-314"
+    },
+    {
+      "issue": "ALL-315",
+      "category": "subtitle",
+      "format": "VobSub（SUB + IDX）",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/ffmpeg.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/sub/vobsub.idx",
+          "filename": "vobsub.idx"
+        },
+        {
+          "url": "https://fate-suite.ffmpeg.org/sub/vobsub.sub",
+          "filename": "vobsub.sub"
+        }
+      ],
+      "notes": "成对保留 .idx 和 .sub；.sub 为关联文件名，下载后检查 IDX 实际引用。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-315"
+    },
+    {
+      "issue": "ALL-316",
+      "category": "subtitle",
+      "format": "PGS（SUP）",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/subtitles.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/sub/pgs_sub.sup",
+          "filename": "pgs_sub.sup"
+        }
+      ],
+      "notes": "上游 FATE 回归文件；远端二进制未在本环境下载或探测。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-316"
+    },
+    {
+      "issue": "ALL-317",
+      "category": "subtitle",
+      "format": "MKS",
+      "path": "fixtures/subtitle/baseline.mks",
+      "sha256": "e6be049868b51c835164f4046570859b738a1f4cf90cf8a9e884053570cbaac4",
+      "bytes": 617,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "subrip",
+            "codec_type": "subtitle"
+          }
+        ],
+        "format": {
+          "format_name": "matroska,webm",
+          "duration": "2.800000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "companion": "fixtures/common/baseline.mp4",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-317"
+    },
+    {
+      "issue": "ALL-318",
+      "category": "subtitle",
+      "format": "SAMI（.sami）",
+      "path": "fixtures/subtitle/baseline.sami",
+      "sha256": "59be8ffdf9082cd79ab16a520fdf8268a91f73d650ec327d05c81f028975b569",
+      "bytes": 152,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "sami",
+            "codec_type": "subtitle"
+          }
+        ],
+        "format": {
+          "format_name": "sami"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "companion": "fixtures/common/baseline.mp4",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-318"
+    },
+    {
+      "issue": "ALL-319",
+      "category": "subtitle",
+      "format": "MP4 Timed Text",
+      "path": "fixtures/subtitle/timed-text.mp4",
+      "sha256": "8305beaf76cd4ee2d6656ecb0fbfb62a3ef8711995537b267dc05828e9c6b72b",
+      "bytes": 294960,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "profile": "Constrained Baseline",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          },
+          {
+            "codec_name": "aac",
+            "profile": "LC",
+            "codec_type": "audio",
+            "channels": 1
+          },
+          {
+            "codec_name": "mov_text",
+            "codec_type": "subtitle"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-319"
+    },
+    {
+      "issue": "ALL-320",
+      "category": "subtitle",
+      "format": "EIA-608",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/subtitles.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/sub/Closedcaption_rollup.m2v",
+          "filename": "Closedcaption_rollup.m2v"
+        }
+      ],
+      "notes": "上游 FATE 回归文件；远端二进制未在本环境下载或探测。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-320"
+    },
+    {
+      "issue": "ALL-321",
+      "category": "subtitle",
+      "format": "EIA-708",
+      "status": "needs_sample",
+      "source_url": "https://kodi.wiki/view/Samples",
+      "notes": "需要实际含 CEA-708 服务的 ATSC/数字电视样本；608 不能代替。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-321"
+    },
+    {
+      "issue": "ALL-322",
+      "category": "advanced",
+      "format": "4K 播放性能",
+      "path": "fixtures/advanced/4k.mp4",
+      "sha256": "6629f5bceac01b354ede80d961a71d575b1a6a34fc2c3cdb71c94fa6a43c52bb",
+      "bytes": 12667015,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "profile": "Constrained Baseline",
+            "codec_type": "video",
+            "width": 3840,
+            "height": 2160,
+            "pix_fmt": "yuv420p"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "2.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。 合成样本只验证基本输出链路，不是高码率性能或显示设备认证；实际硬件验收需补官方样本。",
+      "recommended_source": "https://tor1.mirror.jellyfin.org/test-videos/",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-322"
+    },
+    {
+      "issue": "ALL-323",
+      "category": "advanced",
+      "format": "HDR10",
+      "path": "fixtures/advanced/hdr10.mp4",
+      "sha256": "201c4eb9f363f07aea3022d0f7fdc4383bd2f54b7f1964a05fbc6ac651beed35",
+      "bytes": 20360,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "hevc",
+            "profile": "Main 10",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p10le",
+            "color_space": "bt2020nc",
+            "color_transfer": "smpte2084",
+            "color_primaries": "bt2020"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。 合成样本只验证基本输出链路，不是高码率性能或显示设备认证；实际硬件验收需补官方样本。",
+      "recommended_source": "https://tor1.mirror.jellyfin.org/test-videos/",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-323"
+    },
+    {
+      "issue": "ALL-324",
+      "category": "advanced",
+      "format": "HDR10+",
+      "status": "local_media",
+      "source_url": "https://kodi.wiki/view/Samples",
+      "sample_name": "HDR10+ Profile B Lake Dynamic Changes Test 60fps (MP4)",
+      "notes": "6 秒原创图案，150 帧均带 HDR10+ 元数据，目标亮度在 400/1000 nit 间变化；实际 HDR10+ 显示输出仍需真机验收。",
+      "license": "原创合成测试素材，可用于项目测试",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-324",
+      "path": "fixtures/advanced/hdr10plus.mp4",
+      "sha256": "8d035e7e8079e0a4c7b7a1c749f6d7cc81bc2e0e701dff8c4060a6c3e64f9c7e",
+      "bytes": 208121,
+      "probe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "hevc",
+            "codec_long_name": "H.265 / HEVC (High Efficiency Video Coding)",
+            "profile": "Main 10",
+            "level": 60,
+            "codec_type": "video",
+            "codec_tag_string": "hvc1",
+            "codec_tag": "0x31637668",
+            "width": 320,
+            "height": 240,
+            "coded_width": 320,
+            "coded_height": 240,
+            "has_b_frames": 2,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "4:3",
+            "pix_fmt": "yuv420p10le",
+            "color_range": "tv",
+            "color_space": "bt2020nc",
+            "chroma_location": "left",
+            "field_order": "progressive",
+            "view_ids_available": "",
+            "view_pos_available": "",
+            "id": "0x1",
+            "r_frame_rate": "25/1",
+            "avg_frame_rate": "25/1",
+            "time_base": "1/12800",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 76800,
+            "duration": "6.000000",
+            "bit_rate": "270497",
+            "nb_frames": "150",
+            "extradata_size": 2451,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "VideoHandler",
+              "encoder": "Lavc63.24.100 libx265"
+            }
+          }
+        ],
+        "format": {
+          "filename": "fixtures/advanced/hdr10plus.mp4",
+          "nb_streams": 1,
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "format_long_name": "QuickTime / MOV",
+          "start_time": "0.000000",
+          "duration": "6.000000",
+          "size": "208121",
+          "bit_rate": "277494",
+          "probe_score": 100,
+          "tags": {
+            "major_brand": "isom",
+            "minor_version": "512",
+            "compatible_brands": "isomiso2mp41",
+            "encoder": "Lavf63.16.100"
+          }
+        }
+      }
+    },
+    {
+      "issue": "ALL-325",
+      "category": "advanced",
+      "format": "Dolby Vision",
+      "status": "external_downloaded",
+      "source_url": "https://tor1.mirror.jellyfin.org/test-videos/",
+      "sample_name": "Test Jellyfin 1080p DV P5.mp4",
+      "notes": "官方校验值已核对；覆盖 P5/P8.1/P8.4。解码与实际 DV 显示输出分别验收。",
+      "license": "CC BY-SA 4.0; Gnattu / Jellyfin Test Videos",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-325",
+      "path": "external/ALL-325/Test Jellyfin 1080p DV P5.mp4",
+      "files": [
+        {
+          "path": "external/ALL-325/Test Jellyfin 1080p DV P5.mp4",
+          "sha256": "c0dedeeef7d11c404955e126f9544318cdeb6eab62423528cfde9b567e8ca1a4",
+          "bytes": 50039227,
+          "probe": {
+            "streams": [
+              {
+                "index": 0,
+                "codec_name": "hevc",
+                "codec_long_name": "H.265 / HEVC (High Efficiency Video Coding)",
+                "profile": "Main 10",
+                "level": 123,
+                "codec_type": "video",
+                "codec_tag_string": "dvh1",
+                "codec_tag": "0x31687664",
+                "width": 1920,
+                "height": 1080,
+                "coded_width": 1920,
+                "coded_height": 1088,
+                "has_b_frames": 2,
+                "sample_aspect_ratio": "1:1",
+                "display_aspect_ratio": "16:9",
+                "pix_fmt": "yuv420p10le",
+                "color_range": "pc",
+                "chroma_location": "left",
+                "field_order": "progressive",
+                "view_ids_available": "",
+                "view_pos_available": "",
+                "id": "0x1",
+                "r_frame_rate": "60/1",
+                "avg_frame_rate": "60/1",
+                "time_base": "1/15360",
+                "start_pts": 0,
+                "start_time": "0.000000",
+                "duration_ts": 460032,
+                "duration": "29.950000",
+                "bit_rate": "13359836",
+                "nb_frames": "1797",
+                "extradata_size": 106,
+                "disposition": {
+                  "default": 1,
+                  "dub": 0,
+                  "original": 0,
+                  "comment": 0,
+                  "lyrics": 0,
+                  "karaoke": 0,
+                  "forced": 0,
+                  "hearing_impaired": 0,
+                  "visual_impaired": 0,
+                  "clean_effects": 0,
+                  "attached_pic": 0,
+                  "timed_thumbnails": 0,
+                  "non_diegetic": 0,
+                  "captions": 0,
+                  "descriptions": 0,
+                  "metadata": 0,
+                  "dependent": 0,
+                  "still_image": 0,
+                  "multilayer": 0
+                },
+                "tags": {
+                  "language": "und",
+                  "handler_name": "VideoHandler"
+                },
+                "side_data_list": [
+                  {
+                    "side_data_type": "DOVI configuration record",
+                    "dv_version_major": 1,
+                    "dv_version_minor": 0,
+                    "dv_profile": 5,
+                    "dv_level": 5,
+                    "rpu_present_flag": 1,
+                    "el_present_flag": 0,
+                    "bl_present_flag": 1,
+                    "dv_bl_signal_compatibility_id": 0,
+                    "dv_md_compression": "none"
+                  }
+                ]
+              }
+            ],
+            "format": {
+              "filename": "external/ALL-325/Test Jellyfin 1080p DV P5.mp4",
+              "nb_streams": 1,
+              "nb_programs": 0,
+              "nb_stream_groups": 0,
+              "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+              "format_long_name": "QuickTime / MOV",
+              "start_time": "0.000000",
+              "duration": "29.950000",
+              "size": "50039227",
+              "bit_rate": "13366070",
+              "probe_score": 100,
+              "tags": {
+                "major_brand": "isom",
+                "minor_version": "512",
+                "compatible_brands": "isomdby1iso2mp41",
+                "encoder": "Lavf61.1.100"
+              }
+            }
+          },
+          "profile": "P5",
+          "url": "https://tor1.mirror.jellyfin.org/test-videos/HDR/Dolby%20Vision/Test%20Jellyfin%201080p%20DV%20P5.mp4"
+        },
+        {
+          "path": "external/ALL-325/Test Jellyfin 1080p DV P8.1.mp4",
+          "sha256": "266cda3ffbf46bb73daaf38716ed7dfb2b49e689ca5eb18c585426c1a57957d4",
+          "bytes": 48198953,
+          "probe": {
+            "streams": [
+              {
+                "index": 0,
+                "codec_name": "hevc",
+                "codec_long_name": "H.265 / HEVC (High Efficiency Video Coding)",
+                "profile": "Main 10",
+                "level": 123,
+                "codec_type": "video",
+                "codec_tag_string": "hvc1",
+                "codec_tag": "0x31637668",
+                "width": 1920,
+                "height": 1080,
+                "coded_width": 1920,
+                "coded_height": 1088,
+                "has_b_frames": 2,
+                "sample_aspect_ratio": "1:1",
+                "display_aspect_ratio": "16:9",
+                "pix_fmt": "yuv420p10le",
+                "color_range": "tv",
+                "color_space": "bt2020nc",
+                "color_transfer": "smpte2084",
+                "color_primaries": "bt2020",
+                "chroma_location": "left",
+                "field_order": "progressive",
+                "view_ids_available": "",
+                "view_pos_available": "",
+                "id": "0x1",
+                "r_frame_rate": "60/1",
+                "avg_frame_rate": "60/1",
+                "time_base": "1/15360",
+                "start_pts": 0,
+                "start_time": "0.000000",
+                "duration_ts": 460032,
+                "duration": "29.950000",
+                "bit_rate": "12868274",
+                "nb_frames": "1797",
+                "extradata_size": 107,
+                "disposition": {
+                  "default": 1,
+                  "dub": 0,
+                  "original": 0,
+                  "comment": 0,
+                  "lyrics": 0,
+                  "karaoke": 0,
+                  "forced": 0,
+                  "hearing_impaired": 0,
+                  "visual_impaired": 0,
+                  "clean_effects": 0,
+                  "attached_pic": 0,
+                  "timed_thumbnails": 0,
+                  "non_diegetic": 0,
+                  "captions": 0,
+                  "descriptions": 0,
+                  "metadata": 0,
+                  "dependent": 0,
+                  "still_image": 0,
+                  "multilayer": 0
+                },
+                "tags": {
+                  "language": "und",
+                  "handler_name": "VideoHandler"
+                },
+                "side_data_list": [
+                  {
+                    "side_data_type": "DOVI configuration record",
+                    "dv_version_major": 1,
+                    "dv_version_minor": 0,
+                    "dv_profile": 8,
+                    "dv_level": 5,
+                    "rpu_present_flag": 1,
+                    "el_present_flag": 0,
+                    "bl_present_flag": 1,
+                    "dv_bl_signal_compatibility_id": 1,
+                    "dv_md_compression": "none"
+                  }
+                ]
+              }
+            ],
+            "format": {
+              "filename": "external/ALL-325/Test Jellyfin 1080p DV P8.1.mp4",
+              "nb_streams": 1,
+              "nb_programs": 0,
+              "nb_stream_groups": 0,
+              "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+              "format_long_name": "QuickTime / MOV",
+              "start_time": "0.000000",
+              "duration": "29.950000",
+              "size": "48198953",
+              "bit_rate": "12874511",
+              "probe_score": 100,
+              "tags": {
+                "major_brand": "isom",
+                "minor_version": "512",
+                "compatible_brands": "isomdby1iso2mp41",
+                "encoder": "Lavf61.1.100"
+              }
+            }
+          },
+          "profile": "P8.1",
+          "url": "https://tor1.mirror.jellyfin.org/test-videos/HDR/Dolby%20Vision/Test%20Jellyfin%201080p%20DV%20P8.1.mp4"
+        },
+        {
+          "path": "external/ALL-325/Test Jellyfin 1080p DV P8.4.mp4",
+          "sha256": "eaf21cc55e31694758c9d5cf2ba9f7b448f8447655907380259d4e42a2ea7276",
+          "bytes": 52743679,
+          "probe": {
+            "streams": [
+              {
+                "index": 0,
+                "codec_name": "hevc",
+                "codec_long_name": "H.265 / HEVC (High Efficiency Video Coding)",
+                "profile": "Main 10",
+                "level": 123,
+                "codec_type": "video",
+                "codec_tag_string": "hvc1",
+                "codec_tag": "0x31637668",
+                "width": 1920,
+                "height": 1080,
+                "coded_width": 1920,
+                "coded_height": 1088,
+                "has_b_frames": 2,
+                "sample_aspect_ratio": "1:1",
+                "display_aspect_ratio": "16:9",
+                "pix_fmt": "yuv420p10le",
+                "color_range": "tv",
+                "color_space": "bt2020nc",
+                "color_transfer": "arib-std-b67",
+                "color_primaries": "bt2020",
+                "chroma_location": "left",
+                "field_order": "progressive",
+                "view_ids_available": "",
+                "view_pos_available": "",
+                "id": "0x1",
+                "r_frame_rate": "60/1",
+                "avg_frame_rate": "60/1",
+                "time_base": "1/15360",
+                "start_pts": 0,
+                "start_time": "0.000000",
+                "duration_ts": 460032,
+                "duration": "29.950000",
+                "bit_rate": "14082215",
+                "nb_frames": "1797",
+                "extradata_size": 107,
+                "disposition": {
+                  "default": 1,
+                  "dub": 0,
+                  "original": 0,
+                  "comment": 0,
+                  "lyrics": 0,
+                  "karaoke": 0,
+                  "forced": 0,
+                  "hearing_impaired": 0,
+                  "visual_impaired": 0,
+                  "clean_effects": 0,
+                  "attached_pic": 0,
+                  "timed_thumbnails": 0,
+                  "non_diegetic": 0,
+                  "captions": 0,
+                  "descriptions": 0,
+                  "metadata": 0,
+                  "dependent": 0,
+                  "still_image": 0,
+                  "multilayer": 0
+                },
+                "tags": {
+                  "language": "und",
+                  "handler_name": "VideoHandler"
+                },
+                "side_data_list": [
+                  {
+                    "side_data_type": "DOVI configuration record",
+                    "dv_version_major": 1,
+                    "dv_version_minor": 0,
+                    "dv_profile": 8,
+                    "dv_level": 5,
+                    "rpu_present_flag": 1,
+                    "el_present_flag": 0,
+                    "bl_present_flag": 1,
+                    "dv_bl_signal_compatibility_id": 4,
+                    "dv_md_compression": "none"
+                  }
+                ]
+              }
+            ],
+            "format": {
+              "filename": "external/ALL-325/Test Jellyfin 1080p DV P8.4.mp4",
+              "nb_streams": 1,
+              "nb_programs": 0,
+              "nb_stream_groups": 0,
+              "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+              "format_long_name": "QuickTime / MOV",
+              "start_time": "0.000000",
+              "duration": "29.950000",
+              "size": "52743679",
+              "bit_rate": "14088461",
+              "probe_score": 100,
+              "tags": {
+                "major_brand": "isom",
+                "minor_version": "512",
+                "compatible_brands": "isomdby1iso2mp41",
+                "encoder": "Lavf61.1.100"
+              }
+            }
+          },
+          "profile": "P8.4",
+          "url": "https://tor1.mirror.jellyfin.org/test-videos/HDR/Dolby%20Vision/Test%20Jellyfin%201080p%20DV%20P8.4.mp4"
+        }
+      ],
+      "source": "https://tor1.mirror.jellyfin.org/test-videos/",
+      "color_reference": {
+        "url": "https://tor1.mirror.jellyfin.org/test-videos/SDR/AVC/Test%20Jellyfin%201080p%20AVC%203M.mp4",
+        "sha256": "30f19d65b19f606f5352deb956843692cb6cee9a5bcfb43fce549f94e3bd29ce",
+        "chroma": [
+          0.2967148836279448,
+          0.22621773085778038,
+          0.47706738551427486
+        ],
+        "path": "external/ALL-325/reference-sdr.mp4",
+        "bytes": 11302222
+      }
+    },
+    {
+      "issue": "ALL-326",
+      "category": "advanced",
+      "format": "HLG",
+      "path": "fixtures/advanced/hlg.mp4",
+      "sha256": "b6da51db6c2d50e595952cf01cfb09cc3a018fde474c1e9a153631c5a4c9bfe8",
+      "bytes": 27547,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "hevc",
+            "profile": "Main 10",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p10le",
+            "color_space": "bt2020nc",
+            "color_transfer": "arib-std-b67",
+            "color_primaries": "bt2020"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。 合成样本只验证基本输出链路，不是高码率性能或显示设备认证；实际硬件验收需补官方样本。",
+      "recommended_source": "https://tor1.mirror.jellyfin.org/test-videos/",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-326"
+    },
+    {
+      "issue": "ALL-327",
+      "category": "advanced",
+      "format": "HDR → SDR Tone Mapping",
+      "path": "fixtures/advanced/hdr10.mp4",
+      "sha256": "201c4eb9f363f07aea3022d0f7fdc4383bd2f54b7f1964a05fbc6ac651beed35",
+      "bytes": 20360,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "hevc",
+            "profile": "Main 10",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p10le",
+            "color_space": "bt2020nc",
+            "color_transfer": "smpte2084",
+            "color_primaries": "bt2020"
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。 合成样本只验证基本输出链路，不是高码率性能或显示设备认证；实际硬件验收需补官方样本。",
+      "recommended_source": "https://tor1.mirror.jellyfin.org/test-videos/",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-327"
+    },
+    {
+      "issue": "ALL-328",
+      "category": "advanced",
+      "format": "Jellyfin 自动转封装/转码回退",
+      "status": "scenario",
+      "path": "fixtures/video/av1.webm",
+      "notes": "使用 AV1 素材并配置不支持 AV1 的客户端 profile / 限码率，需实际 Jellyfin 服务；单文件不能验证回退。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-328"
+    },
+    {
+      "issue": "ALL-329",
+      "category": "advanced",
+      "format": "Blu-ray BDMV 目录",
+      "status": "local_disc",
+      "source_url": "https://kodi.wiki/view/Samples",
+      "notes": "完整未加密光盘目录；单一主片，8 秒，440 Hz 音轨。目录生成不等于播放支持。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-329",
+      "path": "fixtures/advanced/bluray",
+      "files": [
+        {
+          "path": "fixtures/advanced/bluray/BDMV/BACKUP/CLIPINF/00000.clpi",
+          "sha256": "b8ebba60eaacf7c8fcc5ce8bda933846b672c783885fd5c3d1a24acb6bd7e706",
+          "bytes": 400
+        },
+        {
+          "path": "fixtures/advanced/bluray/BDMV/BACKUP/MovieObject.bdmv",
+          "sha256": "2e1f45c71e9115613102f885ebd17705f35f14f591c2c03d536c462b29158071",
+          "bytes": 290
+        },
+        {
+          "path": "fixtures/advanced/bluray/BDMV/BACKUP/PLAYLIST/00000.mpls",
+          "sha256": "026cd291d27e193f082db7d10105fe9ff3c14047957c35a4261dfd00b5fc392c",
+          "bytes": 170
+        },
+        {
+          "path": "fixtures/advanced/bluray/BDMV/BACKUP/index.bdmv",
+          "sha256": "06d93a945547bc14fa70776f95369d15c7ea4dd3ad1107cfcac6f8ef52114ad4",
+          "bytes": 120
+        },
+        {
+          "path": "fixtures/advanced/bluray/BDMV/CLIPINF/00000.clpi",
+          "sha256": "b8ebba60eaacf7c8fcc5ce8bda933846b672c783885fd5c3d1a24acb6bd7e706",
+          "bytes": 400
+        },
+        {
+          "path": "fixtures/advanced/bluray/BDMV/MovieObject.bdmv",
+          "sha256": "2e1f45c71e9115613102f885ebd17705f35f14f591c2c03d536c462b29158071",
+          "bytes": 290
+        },
+        {
+          "path": "fixtures/advanced/bluray/BDMV/PLAYLIST/00000.mpls",
+          "sha256": "026cd291d27e193f082db7d10105fe9ff3c14047957c35a4261dfd00b5fc392c",
+          "bytes": 170
+        },
+        {
+          "path": "fixtures/advanced/bluray/BDMV/STREAM/00000.m2ts",
+          "sha256": "65fb6413d16db8ce98bd2acef0153c23f50bcc0e99afed1c56b7f36bbdf4ec57",
+          "bytes": 7139328
+        },
+        {
+          "path": "fixtures/advanced/bluray/BDMV/index.bdmv",
+          "sha256": "06d93a945547bc14fa70776f95369d15c7ea4dd3ad1107cfcac6f8ef52114ad4",
+          "bytes": 120
+        }
+      ],
+      "license": "原创合成测试素材，可用于项目测试"
+    },
+    {
+      "issue": "ALL-330",
+      "category": "advanced",
+      "format": "DVD VIDEO_TS 目录",
+      "status": "local_disc",
+      "source_url": "https://kodi.wiki/view/Samples",
+      "notes": "完整未加密光盘目录；单一主片，8 秒，440 Hz 音轨。目录生成不等于播放支持。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-330",
+      "path": "fixtures/advanced/dvd",
+      "files": [
+        {
+          "path": "fixtures/advanced/dvd/VIDEO_TS/VIDEO_TS.BUP",
+          "sha256": "0dacdf2a5b8e0e9f2e3eadafcae1fbd8498d14119ee589c2714d4460e88ed2b4",
+          "bytes": 6144
+        },
+        {
+          "path": "fixtures/advanced/dvd/VIDEO_TS/VIDEO_TS.IFO",
+          "sha256": "0dacdf2a5b8e0e9f2e3eadafcae1fbd8498d14119ee589c2714d4460e88ed2b4",
+          "bytes": 6144
+        },
+        {
+          "path": "fixtures/advanced/dvd/VIDEO_TS/VTS_01_0.BUP",
+          "sha256": "4076218ff0ead80ab80814b36291a9077a86912536942efdd97ea07d7ab6bda7",
+          "bytes": 12288
+        },
+        {
+          "path": "fixtures/advanced/dvd/VIDEO_TS/VTS_01_0.IFO",
+          "sha256": "4076218ff0ead80ab80814b36291a9077a86912536942efdd97ea07d7ab6bda7",
+          "bytes": 12288
+        },
+        {
+          "path": "fixtures/advanced/dvd/VIDEO_TS/VTS_01_1.VOB",
+          "sha256": "18b27478099613f14d33de0d9dd7422636bd00d48bde30fac279fbc2e2e773d3",
+          "bytes": 6635520
+        }
+      ],
+      "license": "原创合成测试素材，可用于项目测试"
+    },
+    {
+      "issue": "ALL-331",
+      "category": "advanced",
+      "format": "Web 播放可行性",
+      "path": "fixtures/common/baseline.mp4",
+      "sha256": "e069c4a711de81d39466a31a571e1839ad40272030dc6cdd48fc2f36f356df1c",
+      "bytes": 294316,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "profile": "Constrained Baseline",
+            "codec_type": "video",
+            "width": 320,
+            "height": 240,
+            "pix_fmt": "yuv420p"
+          },
+          {
+            "codec_name": "aac",
+            "profile": "LC",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。 基础 AVC/AAC Web 测试，需浏览器及 HLS/服务端回退场景。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-331"
+    },
+    {
+      "issue": "ALL-332",
+      "category": "audio_extension",
+      "format": "XM",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_xm_stereo.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/stereo.xm",
+          "filename": "stereo.xm"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-332"
+    },
+    {
+      "issue": "ALL-333",
+      "category": "audio_extension",
+      "format": "IT",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_it.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/4th_Symmetriad.it",
+          "filename": "4th_Symmetriad.it"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-333"
+    },
+    {
+      "issue": "ALL-334",
+      "category": "audio_extension",
+      "format": "S3M",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_s3m.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/inside_out.s3m",
+          "filename": "inside_out.s3m"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-334"
+    },
+    {
+      "issue": "ALL-335",
+      "category": "audio_extension",
+      "format": "NSF",
+      "status": "needs_sample",
+      "source_url": "https://modland.com/pub/modules/",
+      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-335"
+    },
+    {
+      "issue": "ALL-336",
+      "category": "audio_extension",
+      "format": "SID",
+      "status": "needs_sample",
+      "source_url": "https://modland.com/pub/modules/",
+      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-336"
+    },
+    {
+      "issue": "ALL-337",
+      "category": "audio_extension",
+      "format": "669",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_669.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/sonic_boom.669",
+          "filename": "sonic_boom.669"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-337"
+    },
+    {
+      "issue": "ALL-338",
+      "category": "audio_extension",
+      "format": "ADX",
+      "path": "fixtures/audio/game.adx",
+      "sha256": "8362eb41daf115ec51325b1425723741172a2036e8b69c2cae5777db159fd051",
+      "bytes": 81054,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "adpcm_adx",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "adx",
+          "duration": "3.000667"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-338"
+    },
+    {
+      "issue": "ALL-339",
+      "category": "audio_extension",
+      "format": "ADPLUG",
+      "status": "needs_sample",
+      "source_url": "https://modland.com/pub/modules/",
+      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-339"
+    },
+    {
+      "issue": "ALL-340",
+      "category": "audio_extension",
+      "format": "AMF",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_dsmi.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/musicind.amf",
+          "filename": "musicind.amf"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-340"
+    },
+    {
+      "issue": "ALL-341",
+      "category": "audio_extension",
+      "format": "DMF",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_mod_svdmf.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/FROZEN.DMF",
+          "filename": "FROZEN.DMF"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-341"
+    },
+    {
+      "issue": "ALL-342",
+      "category": "audio_extension",
+      "format": "DSM",
+      "status": "needs_sample",
+      "source_url": "https://modland.com/pub/modules/",
+      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-342"
+    },
+    {
+      "issue": "ALL-343",
+      "category": "audio_extension",
+      "format": "DSP",
+      "status": "needs_sample",
+      "source_url": "https://github.com/bnnm/vgmstream-test/blob/main/doc/FORMATS.md",
+      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-343"
+    },
+    {
+      "issue": "ALL-344",
+      "category": "audio_extension",
+      "format": "FAR",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_far.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/thunddrm.far",
+          "filename": "thunddrm.far"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-344"
+    },
+    {
+      "issue": "ALL-345",
+      "category": "audio_extension",
+      "format": "GDM",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_gdm.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/3d_foot.gdm",
+          "filename": "3d_foot.gdm"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-345"
+    },
+    {
+      "issue": "ALL-346",
+      "category": "audio_extension",
+      "format": "GYM",
+      "status": "needs_sample",
+      "source_url": "https://modland.com/pub/modules/",
+      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-346"
+    },
+    {
+      "issue": "ALL-347",
+      "category": "audio_extension",
+      "format": "IMF",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_imf.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/astaris.imf",
+          "filename": "astaris.imf"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-347"
+    },
+    {
+      "issue": "ALL-348",
+      "category": "audio_extension",
+      "format": "M15",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_m15.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/oxygene2.mod",
+          "filename": "oxygene2.mod"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。 此文件实际采用前缀或不同后缀，不能证明指定后缀已支持。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": true,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-348"
+    },
+    {
+      "issue": "ALL-349",
+      "category": "audio_extension",
+      "format": "MED",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_mmd0.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/Jarre-Like.MED",
+          "filename": "Jarre-Like.MED"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-349"
+    },
+    {
+      "issue": "ALL-350",
+      "category": "audio_extension",
+      "format": "OKT",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_okt.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/OKT.Yes-PartII",
+          "filename": "OKT.Yes-PartII"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。 此文件实际采用前缀或不同后缀，不能证明指定后缀已支持。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": true,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-350"
+    },
+    {
+      "issue": "ALL-351",
+      "category": "audio_extension",
+      "format": "SFX",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_sfx.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/SFX.Crockett%27s_theme",
+          "filename": "SFX.Crockett's_theme"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。 此文件实际采用前缀或不同后缀，不能证明指定后缀已支持。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": true,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-351"
+    },
+    {
+      "issue": "ALL-352",
+      "category": "audio_extension",
+      "format": "STM",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_stm.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/fracture.stm",
+          "filename": "fracture.stm"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-352"
+    },
+    {
+      "issue": "ALL-353",
+      "category": "audio_extension",
+      "format": "ULT",
+      "status": "external_file",
+      "source_url": "https://github.com/libxmp/libxmp/blob/master/test-dev/test_loader_ult.c",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/cybocult.ult",
+          "filename": "cybocult.ult"
+        }
+      ],
+      "notes": "libxmp 正向加载测试所引用文件；未在本地探测，文件可能含版权音乐。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-353"
+    },
+    {
+      "issue": "ALL-354",
+      "category": "audio_extension",
+      "format": "UNI",
+      "status": "needs_sample",
+      "source_url": "https://modland.com/pub/modules/",
+      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-354"
+    },
+    {
+      "issue": "ALL-355",
+      "category": "audio_extension",
+      "format": "XSP",
+      "status": "needs_sample",
+      "source_url": null,
+      "notes": "Kodi 智能播放列表，需媒体库和引用解析，不是独立媒体。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-355"
+    },
+    {
+      "issue": "ALL-356",
+      "category": "audio_extension",
+      "format": "YMF",
+      "status": "needs_sample",
+      "source_url": "https://modland.com/pub/modules/",
+      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-356"
+    },
+    {
+      "issue": "ALL-357",
+      "category": "audio_extension",
+      "format": "ACT",
+      "status": "external_file",
+      "source_url": "https://samples.ffmpeg.org/A-codecs/act/",
+      "files": [
+        {
+          "url": "https://samples.ffmpeg.org/A-codecs/act/REC01.act",
+          "filename": "REC01.act"
+        }
+      ],
+      "notes": "公开样本目录列出的 ACT 录音；未下载验证。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-357"
+    },
+    {
+      "issue": "ALL-358",
+      "category": "audio_extension",
+      "format": "ADP",
+      "status": "external_file",
+      "source_url": "https://github.com/FFmpeg/FFmpeg/blob/master/tests/fate/adpcm.mak",
+      "files": [
+        {
+          "url": "https://fate-suite.ffmpeg.org/adp/shakespr_partial.adp",
+          "filename": "shakespr_partial.adp"
+        }
+      ],
+      "notes": "上游 FATE 回归文件；远端二进制未在本环境下载或探测。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-358"
+    },
+    {
+      "issue": "ALL-359",
+      "category": "audio_extension",
+      "format": "AFC",
+      "status": "needs_sample",
+      "source_url": "https://github.com/bnnm/vgmstream-test/blob/main/doc/FORMATS.md",
+      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-359"
+    },
+    {
+      "issue": "ALL-360",
+      "category": "audio_extension",
+      "format": "AST",
+      "path": "fixtures/audio/game.ast",
+      "sha256": "11af0c0a22cb4fab8f03393d75c547e53da8e21bfc6463390c0ca0a91ffc4e0d",
+      "bytes": 292576,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "pcm_s16be_planar",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "ast",
+          "duration": "3.000000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-360"
+    },
+    {
+      "issue": "ALL-361",
+      "category": "audio_extension",
+      "format": "CDA",
+      "status": "needs_sample",
+      "source_url": null,
+      "notes": "需要音频 CD 设备及真实 CD track 引用，不是独立可播放音频。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-361"
+    },
+    {
+      "issue": "ALL-362",
+      "category": "audio_extension",
+      "format": "CUE",
+      "path": "fixtures/reference/tone.cue",
+      "sha256": "ae0bd765f3c3b50ccfe17bedfc8f666c9478716df49f3c79be36b03366c9facb",
+      "bytes": 60,
+      "status": "local_reference",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "与同目录 WAV 成对测试，验证轨道引用。",
+      "companion": "fixtures/reference/tone.wav",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-362"
+    },
+    {
+      "issue": "ALL-363",
+      "category": "audio_extension",
+      "format": "DVF",
+      "status": "external_file",
+      "source_url": "https://samples.ffmpeg.org/A-codecs/MSV/",
+      "files": [
+        {
+          "url": "https://samples.ffmpeg.org/A-codecs/MSV/taxis.dvf",
+          "filename": "taxis.dvf"
+        }
+      ],
+      "notes": "目录中列出的真实文件名；未下载验证，可能是边界/截断样本。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-363"
+    },
+    {
+      "issue": "ALL-364",
+      "category": "audio_extension",
+      "format": "HPS",
+      "status": "needs_sample",
+      "source_url": "https://github.com/bnnm/vgmstream-test/blob/main/doc/FORMATS.md",
+      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-364"
+    },
+    {
+      "issue": "ALL-365",
+      "category": "audio_extension",
+      "format": "MMF",
+      "path": "fixtures/audio/ringtone.mmf",
+      "sha256": "d6256288900d0bbefa1ab58498c84fbf89b214f31ed288fc182a34eb648be922",
+      "bytes": 12379,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "adpcm_yamaha",
+            "codec_type": "audio",
+            "channels": 1
+          }
+        ],
+        "format": {
+          "format_name": "mmf",
+          "duration": "3.072000"
+        }
+      },
+      "status": "local_media",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "仅经 ffprobe 探测，不代表已验证 OpenPlayX 播放。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-365"
+    },
+    {
+      "issue": "ALL-366",
+      "category": "audio_extension",
+      "format": "MOGG",
+      "status": "needs_sample",
+      "source_url": "https://samples.ffmpeg.org/allsamples.txt",
+      "notes": "需确认实际格式及合法来源；AAX/MOGG 不绕过 DRM 或加密。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-366"
+    },
+    {
+      "issue": "ALL-367",
+      "category": "audio_extension",
+      "format": "MSV",
+      "status": "external_file",
+      "source_url": "https://samples.ffmpeg.org/A-codecs/MSV/",
+      "files": [
+        {
+          "url": "https://samples.ffmpeg.org/A-codecs/MSV/07011600.MSV",
+          "filename": "07011600.MSV"
+        }
+      ],
+      "notes": "目录中列出的真实文件名；未下载验证，可能是边界/截断样本。",
+      "license": "待核实单个样本的使用及再分发许可",
+      "alias_only": false,
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-367"
+    },
+    {
+      "issue": "ALL-368",
+      "category": "audio_extension",
+      "format": "NMF",
+      "status": "needs_sample",
+      "source_url": "https://samples.ffmpeg.org/allsamples.txt",
+      "notes": "需确认实际格式及合法来源；AAX/MOGG 不绕过 DRM 或加密。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-368"
+    },
+    {
+      "issue": "ALL-369",
+      "category": "audio_extension",
+      "format": "PLS",
+      "path": "fixtures/reference/test.pls",
+      "sha256": "32ee931bb9ea70b6f52f1f44a52027d360267963daf762a67205f9ae22f1c2ed",
+      "bytes": 117,
+      "status": "local_reference",
+      "license": "原创合成测试素材，可用于项目测试",
+      "notes": "启动本地 HTTP server 后测试引用解析；不能视为独立媒体。",
+      "companion": "fixtures/audio/mp3.mp3",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-369"
+    }
+  ]
+}

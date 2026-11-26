@@ -1,0 +1,115 @@
+{
+  "source_id": "kodi-samples",
+  "name": "Kodi Test Samples",
+  "homepage": "https://kodi.wiki/view/Samples",
+  "repo_url": null,
+  "commit_hash": null,
+  "license": "Third-party public test clips linked from Kodi Wiki (download on demand; do not commit binaries)",
+  "redistribution": "on_demand_only",
+  "notes": "Directly downloadable HDR/VP9/24p/3D samples linked from Kodi Wiki Samples page.",
+  "updated_at": "2026-11-26T12:59:15+11:00",
+  "files": [
+    {
+      "filename": "HDR10+_Sample_Video.webm",
+      "relpath": "kodi-samples/HDR10+_Sample_Video.webm",
+      "source_url": "https://storage.googleapis.com/downloads.webmproject.org/vp9/decoder-test-streams/HDR10%2B_Sample_Video.webm",
+      "linear": [
+        "ALL-370",
+        "ALL-324"
+      ],
+      "note": "VP9 Profile 2 HDR10+ sample from Kodi Wiki / WebM",
+      "license": "Third-party public test clips linked from Kodi Wiki (download on demand; do not commit binaries)",
+      "commit_hash": null,
+      "downloaded_at": "2026-11-26T09:25:43+11:00",
+      "acquired_via": "downloaded",
+      "http_last_modified": "Mon, 13 Jan 2020 18:59:11 GMT",
+      "http_etag": "\"e530a5b83e0bb72f3078953a14f150da\"",
+      "bytes": 6441206,
+      "sha256": "6a0c47264295e746e7731e0af457088ec65cf49c05c12e08e1e7852855d2f0b5",
+      "probe": {
+        "ok": true,
+        "format_name": "matroska,webm",
+        "duration_ms": 12479,
+        "video_codec": "vp9",
+        "width": 1920,
+        "height": 1080,
+        "sar": "1:1",
+        "pix_fmt": "yuv420p10le",
+        "color_transfer": "smpte2084",
+        "audio_codec": null,
+        "sample_rate": null,
+        "channels": null,
+        "subtitle_codecs": [],
+        "stream_count": 1
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "305_24p.mp4",
+      "relpath": "kodi-samples/305_24p.mp4",
+      "source_url": "https://www.rtings.com/images/test-materials/2015/305_24p.mp4",
+      "linear": [
+        "ALL-370"
+      ],
+      "note": "24p judder test clip from Kodi Wiki / RTINGS",
+      "license": "Third-party public test clips linked from Kodi Wiki (download on demand; do not commit binaries)",
+      "commit_hash": null,
+      "downloaded_at": "2026-11-26T09:26:29+11:00",
+      "acquired_via": "downloaded",
+      "http_last_modified": "Tue, 10 Dec 2019 21:28:24 GMT",
+      "http_etag": "\"683f5050bf849ceb05ed6f41d73f342c\"",
+      "bytes": 6885393,
+      "sha256": "be1770ed733c4572e987b3db7b8aca897e2d3741f5e3beed7cb929c67fd3f7ba",
+      "probe": {
+        "ok": true,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration_ms": 60000,
+        "video_codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "sar": null,
+        "pix_fmt": "yuv420p",
+        "color_transfer": "bt709",
+        "audio_codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "subtitle_codecs": [],
+        "stream_count": 2
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "3D_LR_Pattern.mkv",
+      "relpath": "kodi-samples/3D_LR_Pattern.mkv",
+      "source_url": "https://hometheaterphotos.com/projector2/3D_LR_Pattern.mkv",
+      "linear": [
+        "ALL-370"
+      ],
+      "note": "3D side-by-side pattern MKV from Kodi Wiki",
+      "license": "Third-party public test clips linked from Kodi Wiki (download on demand; do not commit binaries)",
+      "commit_hash": null,
+      "downloaded_at": "2026-11-26T09:26:57+11:00",
+      "acquired_via": "downloaded",
+      "http_last_modified": "Wed, 26 Nov 2025 17:31:25 GMT",
+      "bytes": 109332409,
+      "sha256": "e650f2c51a73416622f3cdbb33fa82aa6072887a7f4208c1e8bdf2af182892a2",
+      "probe": {
+        "ok": true,
+        "format_name": "matroska,webm",
+        "duration_ms": 249916,
+        "video_codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "sar": "1:1",
+        "pix_fmt": "yuv420p",
+        "color_transfer": null,
+        "audio_codec": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 2,
+        "subtitle_codecs": [],
+        "stream_count": 2
+      },
+      "status": "ok"
+    }
+  ]
+}

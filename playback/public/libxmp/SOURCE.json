@@ -1,0 +1,479 @@
+{
+  "source_id": "libxmp",
+  "name": "libxmp Test Data",
+  "homepage": "https://github.com/libxmp/libxmp/tree/master/test-dev/data",
+  "repo_url": "https://github.com/libxmp/libxmp.git",
+  "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+  "license": "MIT / Public domain test modules (see libxmp repository)",
+  "redistribution": "on_demand_only",
+  "notes": "Tracker module regression fixtures pinned to libxmp commit.",
+  "updated_at": "2026-11-26T12:59:15+11:00",
+  "files": [
+    {
+      "filename": "Gaffeltruck.mod",
+      "relpath": "libxmp/Gaffeltruck.mod",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/Gaffeltruck.mod",
+      "linear": [
+        "ALL-370",
+        "ALL-276",
+        "ALL-348"
+      ],
+      "note": "ProTracker MOD module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T09:04:05+11:00",
+      "acquired_via": "downloaded",
+      "http_etag": "\"be707a8caa7d3d3e9b7483e024194a84c9535115629459fb841a54390b71da14\"",
+      "bytes": 196092,
+      "sha256": "e4b1403321fded8788c3cdcb51b4f4823888594abf47798fa3f6812ae0945b3d",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "mod",
+        "audio_codec": "mod"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "ft2_delay_envelope_on.xm",
+      "relpath": "libxmp/ft2_delay_envelope_on.xm",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/ft2_delay_envelope_on.xm",
+      "linear": [
+        "ALL-370",
+        "ALL-332"
+      ],
+      "note": "FastTracker II XM module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T09:04:07+11:00",
+      "acquired_via": "downloaded",
+      "http_etag": "\"3616c4c723b9ae1f2bdff79fe3861ec49b26b7f4cd4e3322b00b1ef77a2935f9\"",
+      "bytes": 3520,
+      "sha256": "1938b8bd2bae03b95056aa93194bab9086a7a68e9a76fc1784a5de1c44546918",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "xm",
+        "audio_codec": "xm"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "reverse_it.it",
+      "relpath": "libxmp/reverse_it.it",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/reverse_it.it",
+      "linear": [
+        "ALL-370",
+        "ALL-333"
+      ],
+      "note": "Impulse Tracker IT module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T09:13:58+11:00",
+      "acquired_via": "downloaded",
+      "http_etag": "\"02025dc44484b9a8c3b2bca491fbc8fb837c879872ecb987fdd060a8578f0f8c\"",
+      "bytes": 37860,
+      "sha256": "f383024249b7532871ea5e7ebf4c53f2b7b1cbfa621ce8b40b1c7e195792d691",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "it",
+        "audio_codec": "it"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "s3m_sample_porta.s3m",
+      "relpath": "libxmp/s3m_sample_porta.s3m",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/s3m_sample_porta.s3m",
+      "linear": [
+        "ALL-370",
+        "ALL-334"
+      ],
+      "note": "Scream Tracker 3 S3M module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T09:04:09+11:00",
+      "acquired_via": "downloaded",
+      "http_etag": "\"dcebe52d8761e80a232e7729f11fedd7d2275836bef84a0c81df4cc28933ef57\"",
+      "bytes": 12054,
+      "sha256": "3591d63fa217c8ce5458131e506ceaf6aee00ef1870dfdfa681982b157f3e57f",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "s3m",
+        "audio_codec": "s3m"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "Inertiaload-1.med",
+      "relpath": "libxmp/Inertiaload-1.med",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/Inertiaload-1.med",
+      "linear": [
+        "ALL-370",
+        "ALL-349"
+      ],
+      "note": "OctaMED MED module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T09:04:09+11:00",
+      "acquired_via": "downloaded",
+      "http_etag": "\"285b4d232426ba2767ead8fdad8e89c4f3aa2a90ab8958d2d438c1b695528430\"",
+      "bytes": 8536,
+      "sha256": "d89a25190e113d232c0c8cf217ed0e6fdce6c7b2d7d9b8bf5628eb05f83a90c3",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "med",
+        "audio_codec": "med"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "stereo.xm",
+      "relpath": "libxmp/stereo.xm",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/stereo.xm",
+      "linear": [
+        "ALL-370",
+        "ALL-332"
+      ],
+      "note": "FastTracker II stereo XM module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:37:46+11:00",
+      "acquired_via": "reused:external/ALL-332/stereo.xm",
+      "bytes": 1812,
+      "sha256": "27ea9b0296b2c847b57a6c8c2f013b107824f4c76690dd41b4b19a1663c55ac4",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "xm",
+        "audio_codec": "xm"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "4th_Symmetriad.it",
+      "relpath": "libxmp/4th_Symmetriad.it",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/m/4th_Symmetriad.it",
+      "linear": [
+        "ALL-370",
+        "ALL-333"
+      ],
+      "note": "Impulse Tracker IT full track",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:37:47+11:00",
+      "acquired_via": "reused:external/ALL-333/4th_Symmetriad.it",
+      "bytes": 81788,
+      "sha256": "f2a56492733d1ec65ff85da2c503ec3c72f035f361f5cdd168d4288d63762e79",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "it",
+        "audio_codec": "it"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "inside_out.s3m",
+      "relpath": "libxmp/inside_out.s3m",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/m/inside_out.s3m",
+      "linear": [
+        "ALL-370",
+        "ALL-334"
+      ],
+      "note": "Scream Tracker 3 S3M full track",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:37:48+11:00",
+      "acquired_via": "reused:external/ALL-334/inside_out.s3m",
+      "bytes": 157584,
+      "sha256": "fb9017d4d9c0d37b33991d2e69f818b78f6c3282649f3854af619a4c493b8cf9",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "s3m",
+        "audio_codec": "s3m"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "sonic_boom.669",
+      "relpath": "libxmp/sonic_boom.669",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/m/sonic_boom.669",
+      "linear": [
+        "ALL-370",
+        "ALL-337"
+      ],
+      "note": "Composer 669 tracker module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:37:50+11:00",
+      "acquired_via": "reused:external/ALL-337/sonic_boom.669",
+      "bytes": 232574,
+      "sha256": "6d092abd2ed1fdc548b143bf0faa5a7a4af54ddcda636026c847e309def1166f",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "669",
+        "audio_codec": "669"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "musicind.amf",
+      "relpath": "libxmp/musicind.amf",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/m/musicind.amf",
+      "linear": [
+        "ALL-370",
+        "ALL-340"
+      ],
+      "note": "DSMI AMF tracker module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:37:51+11:00",
+      "acquired_via": "reused:external/ALL-340/musicind.amf",
+      "bytes": 26728,
+      "sha256": "92d357e0bc0383a8e63049f76abacd5f6fdd674769f387c1a9a0fcf83436a69e",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "amf",
+        "audio_codec": "amf"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "FROZEN.DMF",
+      "relpath": "libxmp/FROZEN.DMF",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/m/FROZEN.DMF",
+      "linear": [
+        "ALL-370",
+        "ALL-341"
+      ],
+      "note": "X-Tracker DMF module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:37:52+11:00",
+      "acquired_via": "reused:external/ALL-341/FROZEN.DMF",
+      "bytes": 130135,
+      "sha256": "4e115d56ffe5cb25f1a28d4230b745e600971d1ff8278c619f8b28ac87c46527",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "dmf",
+        "audio_codec": "dmf"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "thunddrm.far",
+      "relpath": "libxmp/thunddrm.far",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/m/thunddrm.far",
+      "linear": [
+        "ALL-370",
+        "ALL-344"
+      ],
+      "note": "Farandole Composer FAR module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:37:53+11:00",
+      "acquired_via": "reused:external/ALL-344/thunddrm.far",
+      "bytes": 458535,
+      "sha256": "ab98b50362724da5c3648869284dc09c98c55dc1f55cd68db69f4dc8e3fa99ad",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "far",
+        "audio_codec": "far"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "3d_foot.gdm",
+      "relpath": "libxmp/3d_foot.gdm",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/m/3d_foot.gdm",
+      "linear": [
+        "ALL-370",
+        "ALL-345"
+      ],
+      "note": "General DigiMusic GDM module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:37:54+11:00",
+      "acquired_via": "reused:external/ALL-345/3d_foot.gdm",
+      "bytes": 98763,
+      "sha256": "0eab32ea6ca59205d877a1eddd3c3623d186ee7986dc063fa984c2185e0bc228",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "gdm",
+        "audio_codec": "gdm"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "astaris.imf",
+      "relpath": "libxmp/astaris.imf",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/m/astaris.imf",
+      "linear": [
+        "ALL-370",
+        "ALL-347"
+      ],
+      "note": "Imago Orpheus IMF module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:37:57+11:00",
+      "acquired_via": "reused:external/ALL-347/astaris.imf",
+      "bytes": 535850,
+      "sha256": "6c077e739a4619840da92c96c3499881f3e75597ff23a2eb22f9071aad0b0bf4",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "imf",
+        "audio_codec": "imf"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "oxygene2.mod",
+      "relpath": "libxmp/oxygene2.mod",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/m/oxygene2.mod",
+      "linear": [
+        "ALL-370",
+        "ALL-348"
+      ],
+      "note": "15-instrument Soundtracker M15/MOD module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:37:58+11:00",
+      "acquired_via": "reused:external/ALL-348/oxygene2.mod",
+      "bytes": 71040,
+      "sha256": "19bf105c8d02379b8c3917c7bbbd20b0e75789d6db365850bbcd7343c3be6967",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "mod",
+        "audio_codec": "mod"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "Jarre-Like.MED",
+      "relpath": "libxmp/Jarre-Like.MED",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/m/Jarre-Like.MED",
+      "linear": [
+        "ALL-370",
+        "ALL-349"
+      ],
+      "note": "OctaMED MED full track",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:37:59+11:00",
+      "acquired_via": "reused:external/ALL-349/Jarre-Like.MED",
+      "bytes": 140964,
+      "sha256": "d492307e0aaf008e145520ab0fa8879d7075d864f5de53bff33b304eeb40b4f9",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "med",
+        "audio_codec": "med"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "OKT.Yes-PartII",
+      "relpath": "libxmp/OKT.Yes-PartII",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/m/OKT.Yes-PartII",
+      "linear": [
+        "ALL-370",
+        "ALL-350"
+      ],
+      "note": "Oktalyzer OKT module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:37:59+11:00",
+      "acquired_via": "reused:external/ALL-350/OKT.Yes-PartII",
+      "bytes": 136780,
+      "sha256": "b21bc4aa594e0db4955cfa2faa255201a7df7bf8d580cea0a821ef63fae60b6b",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "okt",
+        "audio_codec": "okt"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "SFX.Crockett's_theme",
+      "relpath": "libxmp/SFX.Crockett's_theme",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/m/SFX.Crockett%27s_theme",
+      "linear": [
+        "ALL-370",
+        "ALL-351"
+      ],
+      "note": "SoundFX SFX module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:38:00+11:00",
+      "acquired_via": "reused:external/ALL-351/SFX.Crockett's_theme",
+      "bytes": 115984,
+      "sha256": "944ecc6cf03953472fe4511fdb46ae0d9d51a50c3747366fe0cb94ec551fa93d",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "sfx",
+        "audio_codec": "sfx"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "fracture.stm",
+      "relpath": "libxmp/fracture.stm",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/m/fracture.stm",
+      "linear": [
+        "ALL-370",
+        "ALL-352"
+      ],
+      "note": "Scream Tracker 2 STM module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:38:02+11:00",
+      "acquired_via": "reused:external/ALL-352/fracture.stm",
+      "bytes": 188193,
+      "sha256": "7956887ffdd92598866c42dac5486605142105584590ef69b5afa68c0a45b566",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "stm",
+        "audio_codec": "stm"
+      },
+      "status": "ok"
+    },
+    {
+      "filename": "cybocult.ult",
+      "relpath": "libxmp/cybocult.ult",
+      "source_url": "https://raw.githubusercontent.com/libxmp/libxmp/5c63c2f7809dc6f17342df738a3dde5ca65221c9/test-dev/data/m/cybocult.ult",
+      "linear": [
+        "ALL-370",
+        "ALL-353"
+      ],
+      "note": "UltraTracker ULT module",
+      "license": "MIT / Public domain test modules (see libxmp repository)",
+      "commit_hash": "5c63c2f7809dc6f17342df738a3dde5ca65221c9",
+      "downloaded_at": "2026-11-26T06:38:03+11:00",
+      "acquired_via": "reused:external/ALL-353/cybocult.ult",
+      "bytes": 330962,
+      "sha256": "0a1c7e1b0d33e2e0246ea4f8967417ef6b01d0deaf1ecfc062ba40fbfb982ed2",
+      "probe": {
+        "ok": true,
+        "validator": "tracker_header",
+        "format_name": "ult",
+        "audio_codec": "ult"
+      },
+      "status": "ok"
+    }
+  ]
+}

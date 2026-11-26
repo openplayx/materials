@@ -1,0 +1,1709 @@
+{
+  "ASF": {
+    "path": "fixtures/video/asf.asf",
+    "sha256": "464d470cf49ae5a251877a18efea0555e93313e00ac36a53517e2825073cbe82",
+    "bytes": 160741,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "wmv2",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "asf",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "RM": {
+    "path": "fixtures/video/real.rm",
+    "sha256": "825bbcb994a59b2dff8da889d948d43babc66afd26b4eadb77b98e16f586cf85",
+    "bytes": 160886,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "rv20",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "rm",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "DIVX": {
+    "path": "fixtures/video/divx.divx",
+    "sha256": "7ed2dd6af7d20b06d9c1227bfe429a931562019566cf94726564ae07b5f0e3f3",
+    "bytes": 161866,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mpeg4",
+          "profile": "Simple Profile",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "avi",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "XVID": {
+    "path": "fixtures/video/xvid.xvid",
+    "sha256": "2cde7221e739716548c2026934272062014253c6fc6e771296485c44228451af",
+    "bytes": 120530,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mpeg4",
+          "profile": "Simple Profile",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "avi",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "QT": {
+    "path": "fixtures/video/quicktime.qt",
+    "sha256": "057994c751934c6a3129976f54b6943c08ff32f8338131b36d6f2f565722e404",
+    "bytes": 265981,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "Constrained Baseline",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "M2T": {
+    "path": "fixtures/video/transport.m2t",
+    "sha256": "ef701fbff6d9cc438f6c2f601a4add820a3c3ffc15e97bf34b3bb2bb49fb65ee",
+    "bytes": 178412,
+    "probe": {
+      "programs": [
+        {
+          "streams": [
+            {
+              "codec_name": "mpeg2video",
+              "profile": "Main",
+              "codec_type": "video",
+              "width": 320,
+              "height": 240,
+              "pix_fmt": "yuv420p",
+              "side_data_list": [
+                {}
+              ]
+            }
+          ]
+        }
+      ],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mpeg2video",
+          "profile": "Main",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p",
+          "side_data_list": [
+            {}
+          ]
+        }
+      ],
+      "format": {
+        "format_name": "mpegts",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "M2V": {
+    "path": "fixtures/video/mpeg2.m2v",
+    "sha256": "895c0577dd15c3d4bf9c14128a0db62cb284214a766e988b82771918790fff4f",
+    "bytes": 155404,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mpeg2video",
+          "profile": "Main",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p",
+          "side_data_list": [
+            {}
+          ]
+        }
+      ],
+      "format": {
+        "format_name": "mpegvideo"
+      }
+    }
+  },
+  "TP": {
+    "path": "fixtures/video/transport.tp",
+    "sha256": "ef701fbff6d9cc438f6c2f601a4add820a3c3ffc15e97bf34b3bb2bb49fb65ee",
+    "bytes": 178412,
+    "probe": {
+      "programs": [
+        {
+          "streams": [
+            {
+              "codec_name": "mpeg2video",
+              "profile": "Main",
+              "codec_type": "video",
+              "width": 320,
+              "height": 240,
+              "pix_fmt": "yuv420p",
+              "side_data_list": [
+                {}
+              ]
+            }
+          ]
+        }
+      ],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mpeg2video",
+          "profile": "Main",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p",
+          "side_data_list": [
+            {}
+          ]
+        }
+      ],
+      "format": {
+        "format_name": "mpegts",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "WTV": {
+    "path": "fixtures/video/tv.wtv",
+    "sha256": "c9ed49a5542fd6aa3fa751ab4c159b22aa441e17dbf52709d07cca065b9f6b13",
+    "bytes": 196608,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mpeg2video",
+          "profile": "Main",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p",
+          "side_data_list": [
+            {}
+          ]
+        }
+      ],
+      "format": {
+        "format_name": "wtv",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "3G2": {
+    "path": "fixtures/video/mobile.3g2",
+    "sha256": "f79481420db958dbf19e0fe858c11e90edeb0241df4fbdd6df9131a25ed30c5b",
+    "bytes": 155241,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mpeg4",
+          "profile": "Simple Profile",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "F4V": {
+    "path": "fixtures/video/flash.f4v",
+    "sha256": "68bf3c0d2e319aab280435e57bbc808c8ff93f48b685afd638d64e4967176c67",
+    "bytes": 266014,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "Constrained Baseline",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "MK3D": {
+    "path": "fixtures/video/stereo.mk3d",
+    "sha256": "18a1d26d43f460b0125cb2874d68190fbdc915c5c5bee89128ea65206886a483",
+    "bytes": 527489,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "Constrained Baseline",
+          "codec_type": "video",
+          "width": 640,
+          "height": 240,
+          "pix_fmt": "yuv420p",
+          "side_data_list": [
+            {}
+          ]
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "MPE": {
+    "path": "fixtures/video/mpeg.mpe",
+    "sha256": "e10fb4defb6e21ace09d1d1f21f56938aa98fd84658efc09fe616c54be61f255",
+    "bytes": 155648,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mpeg1video",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p",
+          "side_data_list": [
+            {}
+          ]
+        }
+      ],
+      "format": {
+        "format_name": "mpeg",
+        "duration": "2.980000"
+      }
+    }
+  },
+  "OGV": {
+    "path": "fixtures/video/theora.ogv",
+    "sha256": "2512c29519b29e2fbe5f66574475694e42679daad64489ef19e921eb72240bd3",
+    "bytes": 82870,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "theora",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "ogg",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "MPEG-2": {
+    "path": "fixtures/video/mpeg2.mpg",
+    "sha256": "7036f70e68c6b7d33f0ecc3a1d0f22a6973980c86bf285c0859b3599ee301a79",
+    "bytes": 157696,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mpeg2video",
+          "profile": "Main",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p",
+          "side_data_list": [
+            {}
+          ]
+        }
+      ],
+      "format": {
+        "format_name": "mpeg",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "MPEG-4 SP": {
+    "path": "fixtures/video/mpeg4-sp.avi",
+    "sha256": "594703e7efc4f9ef93ba744ad610e86cd38f0841daa961e8a114dfa072bd42cd",
+    "bytes": 161866,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mpeg4",
+          "profile": "Simple Profile",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "avi",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "MPEG-4 ASP": {
+    "path": "fixtures/video/mpeg4-asp.avi",
+    "sha256": "1b6713541e561ac8754f171ecaaf2eadfad625fb0c3bdc704c7be3bad6607503",
+    "bytes": 183608,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mpeg4",
+          "profile": "Advanced Simple Profile",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "avi",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "H.264 8bit": {
+    "path": "fixtures/video/h264-8.mp4",
+    "sha256": "32c909b5da0003b8d5c698668f609269fc4776bffa1e8fd33cd6649633e6d621",
+    "bytes": 266034,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "Constrained Baseline",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "H.264 10bit": {
+    "path": "fixtures/video/h264-10.mp4",
+    "sha256": "95a8f6b1c287903c55dfc74e85a8b1d7c6b24b77afdd77235550aced42cd63ec",
+    "bytes": 264488,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "High 10",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p10le"
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "H.265 8bit": {
+    "path": "fixtures/video/hevc-8.mp4",
+    "sha256": "1445c9378fdd30d69988fe07753524291935d14e3c17c150dd053de2e40b88a0",
+    "bytes": 89501,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "hevc",
+          "profile": "Main",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "H.265 10bit": {
+    "path": "fixtures/video/hevc-10.mp4",
+    "sha256": "3d7244c309fb44e9722f8ce0bc23447b6c511dacf7ad9d2707850a88744ab888",
+    "bytes": 89653,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "hevc",
+          "profile": "Main 10",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p10le"
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "VP8": {
+    "path": "fixtures/video/vp8.webm",
+    "sha256": "a91c19b4d3e959f6a82b03488c1251b3a5d9014752bef4ab45d48b25bbbcf37a",
+    "bytes": 95079,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp8",
+          "profile": "0",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "VP9": {
+    "path": "fixtures/video/vp9.webm",
+    "sha256": "3bfbbee08b70b4e541441a519b74df9907b19ca59dcd67051ea45469226e33dd",
+    "bytes": 160593,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "profile": "Profile 0",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "AV1": {
+    "path": "fixtures/video/av1.webm",
+    "sha256": "c9b953c2c5b3ed1755f812baab0d55f0c09224e6b9d0a6028e8b2e6c474b6b6d",
+    "bytes": 45878,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "av1",
+          "profile": "Main",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "RealVideo": {
+    "path": "fixtures/video/realvideo.rm",
+    "sha256": "825bbcb994a59b2dff8da889d948d43babc66afd26b4eadb77b98e16f586cf85",
+    "bytes": 160886,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "rv20",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "rm",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "MXF": {
+    "path": "fixtures/video/professional.mxf",
+    "sha256": "1d7bb0d99c8327526d8063a6f0a407928e3aeaf5959583440afd18f6f826037f",
+    "bytes": 967225,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mpeg2video",
+          "profile": "Main",
+          "codec_type": "video",
+          "width": 720,
+          "height": 576,
+          "pix_fmt": "yuv420p",
+          "side_data_list": [
+            {}
+          ]
+        }
+      ],
+      "format": {
+        "format_name": "mxf",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "DV": {
+    "path": "fixtures/video/pal.dv",
+    "sha256": "0748322871f92278cb6b627ee0af86633b22653a4eed818536c535a027d9487a",
+    "bytes": 10800000,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "dvvideo",
+          "codec_type": "video",
+          "width": 720,
+          "height": 576,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "dv",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "AMV": {
+    "path": "fixtures/video/player.amv",
+    "sha256": "41bdcf0032cc2328dab7ad0a86245694ec64040480154fd9ddc0d2785b3ac90b",
+    "bytes": 278442,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "amv",
+          "profile": "192",
+          "codec_type": "video",
+          "width": 160,
+          "height": 120,
+          "pix_fmt": "yuvj420p",
+          "color_space": "bt470bg"
+        },
+        {
+          "codec_name": "adpcm_ima_amv",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "avi"
+      }
+    }
+  },
+  "ALAC": {
+    "path": "fixtures/audio/lossless.alac",
+    "sha256": "12fcf7635d1637ef6b6f3d3fb86d64dd5a4adf4a87beef548bab9a30b2c6635d",
+    "bytes": 57585,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "alac",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "WV": {
+    "path": "fixtures/audio/lossless.wv",
+    "sha256": "803525f662d212ddbbc815fea6b94a9525b634e791c98f17ac717fda7a1ffdf7",
+    "bytes": 68540,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "wavpack",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "wv",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "MKA": {
+    "path": "fixtures/audio/audio.mka",
+    "sha256": "7ac7d81d0523545c583c617c0768863a05f74e7f978965b0e8406c15c198d78f",
+    "bytes": 40118,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "flac",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "RF64": {
+    "path": "fixtures/audio/large_header.rf64",
+    "sha256": "f9766e26a88275add48333a2e7fba59b00beadfd3ccb36c21ae69ff555e4b331",
+    "bytes": 288114,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_s16le",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "wav",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "AC3": {
+    "path": "fixtures/audio/dolby.ac3",
+    "sha256": "d5bf3022e71a302e426db032db043d18c307181d142e46c9b37056656bdbeae7",
+    "bytes": 36096,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "ac3",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "ac3",
+        "duration": "3.008000"
+      }
+    }
+  },
+  "EAC3": {
+    "path": "fixtures/audio/dolby.eac3",
+    "sha256": "1dffc7664a4ad4be94ff09d1efe7c3f7290b758a2b46733f87fa59f8d9d141d2",
+    "bytes": 36096,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "eac3",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "eac3",
+        "duration": "3.008000"
+      }
+    }
+  },
+  "EC3": {
+    "path": "fixtures/audio/dolby.ec3",
+    "sha256": "1dffc7664a4ad4be94ff09d1efe7c3f7290b758a2b46733f87fa59f8d9d141d2",
+    "bytes": 36096,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "eac3",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "eac3",
+        "duration": "3.008000"
+      }
+    }
+  },
+  "DTS": {
+    "path": "fixtures/audio/dts.dts",
+    "sha256": "4e84221b453ee5cfea34ad4f4063bb01a3b400c9fe7d6f05c2fb7c5101074b45",
+    "bytes": 531288,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "dts",
+          "profile": "DTS",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "dts",
+        "duration": "3.011833"
+      }
+    }
+  },
+  "MP2": {
+    "path": "fixtures/audio/layer2.mp2",
+    "sha256": "57d0eb074a886a7e3302dd876364a43abe81a7a1448b53a8649825d2d2fdf182",
+    "bytes": 144000,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mp2",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "mp3",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "MPA": {
+    "path": "fixtures/audio/layer2.mpa",
+    "sha256": "57d0eb074a886a7e3302dd876364a43abe81a7a1448b53a8649825d2d2fdf182",
+    "bytes": 144000,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mp2",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "mp3",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "OGA": {
+    "path": "fixtures/audio/vorbis.oga",
+    "sha256": "9c5be3f7ff6c0fa30f0195899ee6709dce28192a778ae45179f3bdf96971124c",
+    "bytes": 9501,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "ogg",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "AIF": {
+    "path": "fixtures/audio/pcm.aif",
+    "sha256": "43e2774096551b2ab3ed424d8508f4d5578c42a1a7e207c3fd6383ea8abfae6a",
+    "bytes": 288054,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_s16be",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "aiff",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "AIFC": {
+    "path": "fixtures/audio/compressed.aifc",
+    "sha256": "fcf81c8881b1faa4f286baec3c0c8dff842a2ab1adb7872153918118034d960a",
+    "bytes": 144072,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_mulaw",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "aiff",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "AU": {
+    "path": "fixtures/audio/sun.au",
+    "sha256": "bcf312e5769f4d3baa49e0bc52748e09c35d72f9476ccbfbca7f8ee882825f76",
+    "bytes": 288032,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_s16be",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "au",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "RA": {
+    "path": "fixtures/audio/real.ra",
+    "sha256": "a4ca18d8a6970f6935515382b33cfcaa3a343ea949e4dd50310af7a16c36ee0d",
+    "bytes": 5099,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "ra_144",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "rm",
+        "duration": "0.000000"
+      }
+    }
+  },
+  "GSM": {
+    "path": "fixtures/audio/phone.gsm",
+    "sha256": "6e84a44b928ff15720d450287c18c660e163b7307a1e28420b94fce82ef9f478",
+    "bytes": 4950,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "gsm",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "gsm",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "3GP": {
+    "path": "fixtures/audio/voice.3gp",
+    "sha256": "b77aa1e129a4b7bb937d6b9912c4c839ed21daca03ccb3fd2f3f02ee7c6559b5",
+    "bytes": 27598,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "aac",
+          "profile": "LC",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "M4B": {
+    "path": "fixtures/audio/book.m4b",
+    "sha256": "5a088747a67e137a5e1a3c46e15609107ec9a86fade11723df132006a327e243",
+    "bytes": 27695,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "aac",
+          "profile": "LC",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "ADX": {
+    "path": "fixtures/audio/game.adx",
+    "sha256": "8362eb41daf115ec51325b1425723741172a2036e8b69c2cae5777db159fd051",
+    "bytes": 81054,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "adpcm_adx",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "adx",
+        "duration": "3.000667"
+      }
+    }
+  },
+  "AST": {
+    "path": "fixtures/audio/game.ast",
+    "sha256": "11af0c0a22cb4fab8f03393d75c547e53da8e21bfc6463390c0ca0a91ffc4e0d",
+    "bytes": 292576,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_s16be_planar",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "ast",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "MMF": {
+    "path": "fixtures/audio/ringtone.mmf",
+    "sha256": "d6256288900d0bbefa1ab58498c84fbf89b214f31ed288fc182a34eb648be922",
+    "bytes": 12379,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "adpcm_yamaha",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "mmf",
+        "duration": "3.072000"
+      }
+    }
+  },
+  "MP3": {
+    "path": "fixtures/audio/mp3.mp3",
+    "sha256": "5c2c22063662ef7be5b7cc5bb3770408c5b6e889b5c1db584b53e48912b48ab1",
+    "bytes": 24428,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "mp3",
+        "duration": "3.024000"
+      }
+    }
+  },
+  "AAC": {
+    "path": "fixtures/audio/aac.m4a",
+    "sha256": "5a088747a67e137a5e1a3c46e15609107ec9a86fade11723df132006a327e243",
+    "bytes": 27695,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "aac",
+          "profile": "LC",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "FLAC": {
+    "path": "fixtures/audio/flac.flac",
+    "sha256": "f6523cf314c91441f21845e5a46e6c00dfc1e7ce9a68d59d60d0571b56ba2fac",
+    "bytes": 47586,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "flac",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "flac",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "ALAC codec": {
+    "path": "fixtures/audio/alac.m4a",
+    "sha256": "12fcf7635d1637ef6b6f3d3fb86d64dd5a4adf4a87beef548bab9a30b2c6635d",
+    "bytes": 57585,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "alac",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "Vorbis": {
+    "path": "fixtures/audio/vorbis.ogg",
+    "sha256": "fe9afbdd2b139f62c484f6bf82aa408523783e5b2286143a1776844bed4e482a",
+    "bytes": 9501,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "ogg",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "Opus": {
+    "path": "fixtures/audio/opus.opus",
+    "sha256": "333f4dec9cccc7e4c13330033a611b47eb1fc6bdc9bcc71a16011ee24d95035a",
+    "bytes": 28788,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "ogg",
+        "duration": "3.006500"
+      }
+    }
+  },
+  "TrueHD": {
+    "path": "fixtures/audio/truehd.thd",
+    "sha256": "8a084dfcc9efbdd83c20a7f20cb2878a4eac931e4393d98416e2f42ced87fc02",
+    "bytes": 102406,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "truehd",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "truehd"
+      }
+    }
+  },
+  "BASE": {
+    "path": "fixtures/common/baseline.mp4",
+    "sha256": "e069c4a711de81d39466a31a571e1839ad40272030dc6cdd48fc2f36f356df1c",
+    "bytes": 294316,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "Constrained Baseline",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        },
+        {
+          "codec_name": "aac",
+          "profile": "LC",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "4K 播放性能": {
+    "path": "fixtures/advanced/4k.mp4",
+    "sha256": "6629f5bceac01b354ede80d961a71d575b1a6a34fc2c3cdb71c94fa6a43c52bb",
+    "bytes": 12667015,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "Constrained Baseline",
+          "codec_type": "video",
+          "width": 3840,
+          "height": 2160,
+          "pix_fmt": "yuv420p"
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "2.000000"
+      }
+    }
+  },
+  "HDR10": {
+    "path": "fixtures/advanced/hdr10.mp4",
+    "sha256": "201c4eb9f363f07aea3022d0f7fdc4383bd2f54b7f1964a05fbc6ac651beed35",
+    "bytes": 20360,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "hevc",
+          "profile": "Main 10",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p10le",
+          "color_space": "bt2020nc",
+          "color_transfer": "smpte2084",
+          "color_primaries": "bt2020"
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "HLG": {
+    "path": "fixtures/advanced/hlg.mp4",
+    "sha256": "b6da51db6c2d50e595952cf01cfb09cc3a018fde474c1e9a153631c5a4c9bfe8",
+    "bytes": 27547,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "hevc",
+          "profile": "Main 10",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p10le",
+          "color_space": "bt2020nc",
+          "color_transfer": "arib-std-b67",
+          "color_primaries": "bt2020"
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "cue_wav": {
+    "path": "fixtures/reference/tone.wav",
+    "sha256": "c7d240a4a07d57c5ec9910188fa3634ef85783d6122bb373ab8249bf68a726cc",
+    "bytes": 529278,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_s16le",
+          "codec_type": "audio",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "format_name": "wav",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "SRT": {
+    "path": "fixtures/subtitle/baseline.srt",
+    "sha256": "2da78d16c2fc05bc61b0746e92d666afb608c52f86cec5294711d957ca7ceaa9",
+    "bytes": 101,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "subrip",
+          "codec_type": "subtitle"
+        }
+      ],
+      "format": {
+        "format_name": "srt"
+      }
+    }
+  },
+  "WebVTT": {
+    "path": "fixtures/subtitle/baseline.vtt",
+    "sha256": "47b7711c89c2595b968b7406822d00a79fff88330c5ea70678922291cb350b15",
+    "bytes": 105,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "webvtt",
+          "codec_type": "subtitle"
+        }
+      ],
+      "format": {
+        "format_name": "webvtt"
+      }
+    }
+  },
+  "ASS": {
+    "path": "fixtures/subtitle/baseline.ass",
+    "sha256": "abe42c6a3881bb74e862b4dcbeb633c47ffb904f2d421268ea63d5ca30240106",
+    "bytes": 717,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "ass",
+          "codec_type": "subtitle"
+        }
+      ],
+      "format": {
+        "format_name": "ass"
+      }
+    }
+  },
+  "MKS": {
+    "path": "fixtures/subtitle/baseline.mks",
+    "sha256": "e6be049868b51c835164f4046570859b738a1f4cf90cf8a9e884053570cbaac4",
+    "bytes": 617,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "subrip",
+          "codec_type": "subtitle"
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "duration": "2.800000"
+      }
+    }
+  },
+  "MP4 Timed Text": {
+    "path": "fixtures/subtitle/timed-text.mp4",
+    "sha256": "8305beaf76cd4ee2d6656ecb0fbfb62a3ef8711995537b267dc05828e9c6b72b",
+    "bytes": 294960,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "Constrained Baseline",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        },
+        {
+          "codec_name": "aac",
+          "profile": "LC",
+          "codec_type": "audio",
+          "channels": 1
+        },
+        {
+          "codec_name": "mov_text",
+          "codec_type": "subtitle"
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "SSA": {
+    "path": "fixtures/subtitle/baseline.ssa",
+    "sha256": "45de168ace3f7682e3ed57f071fd142a93398c75c0b938065de45cf180b24c84",
+    "bytes": 472,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "ass",
+          "codec_type": "subtitle"
+        }
+      ],
+      "format": {
+        "format_name": "ass"
+      }
+    }
+  },
+  "SAMI（.sami）": {
+    "path": "fixtures/subtitle/baseline.sami",
+    "sha256": "59be8ffdf9082cd79ab16a520fdf8268a91f73d650ec327d05c81f028975b569",
+    "bytes": 152,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "sami",
+          "codec_type": "subtitle"
+        }
+      ],
+      "format": {
+        "format_name": "sami"
+      }
+    }
+  },
+  "STRM": {
+    "path": "fixtures/reference/test.strm",
+    "sha256": "6a8e0adb91379bf40e34bd0358f97b3f01b45af5a6920fc79acd54ac93622bbd",
+    "bytes": 51,
+    "kind": "reference_text"
+  },
+  "ASX": {
+    "path": "fixtures/reference/test.asx",
+    "sha256": "1b8c9f397906ff8f576ff43d64949a2bfd6dcc0c3902fafdef67bc756ce1a4b7",
+    "bytes": 129,
+    "kind": "reference_text"
+  },
+  "PLS": {
+    "path": "fixtures/reference/test.pls",
+    "sha256": "32ee931bb9ea70b6f52f1f44a52027d360267963daf762a67205f9ae22f1c2ed",
+    "bytes": 117,
+    "kind": "reference_text"
+  },
+  "CUE": {
+    "path": "fixtures/reference/tone.cue",
+    "sha256": "ae0bd765f3c3b50ccfe17bedfc8f666c9478716df49f3c79be36b03366c9facb",
+    "bytes": 60,
+    "kind": "reference_text"
+  },
+  "MOD": {
+    "path": "fixtures/audio/tone.mod",
+    "sha256": "84898c482d52f723b9af4dbbf0b53c7c953dc740e40eeac883a80016b1379f6e",
+    "bytes": 2172,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_f32le",
+          "codec_type": "audio",
+          "channels": 2
+        }
+      ],
+      "format": {
+        "format_name": "libopenmpt",
+        "duration": "7.680000"
+      }
+    }
+  },
+  "DSF": {
+    "path": "fixtures/audio/tone.dsf",
+    "sha256": "494375f6b24abf06a38ae8215a661d998648ecc823b9c27da1b8b609c2e15ca8",
+    "bytes": 356444,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "dsd_lsbf_planar",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "dsf",
+        "duration": "1.010068"
+      }
+    }
+  },
+  "HDR → SDR Tone Mapping": {
+    "path": "fixtures/advanced/hdr10.mp4",
+    "sha256": "201c4eb9f363f07aea3022d0f7fdc4383bd2f54b7f1964a05fbc6ac651beed35",
+    "bytes": 20360,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "hevc",
+          "profile": "Main 10",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p10le",
+          "color_space": "bt2020nc",
+          "color_transfer": "smpte2084",
+          "color_primaries": "bt2020"
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  },
+  "AC3 codec": {
+    "path": "fixtures/audio/dolby.ac3",
+    "sha256": "d5bf3022e71a302e426db032db043d18c307181d142e46c9b37056656bdbeae7",
+    "bytes": 36096,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "ac3",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "ac3",
+        "duration": "3.008000"
+      }
+    }
+  },
+  "EAC3 codec": {
+    "path": "fixtures/audio/dolby.eac3",
+    "sha256": "1dffc7664a4ad4be94ff09d1efe7c3f7290b758a2b46733f87fa59f8d9d141d2",
+    "bytes": 36096,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "eac3",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "eac3",
+        "duration": "3.008000"
+      }
+    }
+  },
+  "DTS codec": {
+    "path": "fixtures/audio/dts.dts",
+    "sha256": "4e84221b453ee5cfea34ad4f4063bb01a3b400c9fe7d6f05c2fb7c5101074b45",
+    "bytes": 531288,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "dts",
+          "profile": "DTS",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "dts",
+        "duration": "3.011833"
+      }
+    }
+  },
+  "Web 播放可行性": {
+    "path": "fixtures/common/baseline.mp4",
+    "sha256": "e069c4a711de81d39466a31a571e1839ad40272030dc6cdd48fc2f36f356df1c",
+    "bytes": 294316,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "profile": "Constrained Baseline",
+          "codec_type": "video",
+          "width": 320,
+          "height": 240,
+          "pix_fmt": "yuv420p"
+        },
+        {
+          "codec_name": "aac",
+          "profile": "LC",
+          "codec_type": "audio",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration": "3.000000"
+      }
+    }
+  }
+}

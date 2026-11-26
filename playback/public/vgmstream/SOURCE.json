@@ -1,0 +1,12 @@
+{
+  "source_id": "vgmstream",
+  "name": "vgmstream",
+  "homepage": "https://github.com/vgmstream/vgmstream",
+  "repo_url": "https://github.com/vgmstream/vgmstream.git",
+  "commit_hash": "025860b137a392e017942c078161b67a25bdc016",
+  "license": "ISC / Custom",
+  "redistribution": "reference_tool_only",
+  "notes": "Decoder library repository without bundled copyrighted game audio streams; pinned commit recorded for reference.",
+  "updated_at": "2026-11-26T12:59:18+11:00",
+  "files": []
+}
