@@ -7,7 +7,7 @@ import pathlib
 import tarfile
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-GROUPS = ('playback', 'fate-suite', 'matroska-test-files', 'mcp-imdb-testdata')
+GROUPS = ('playback', 'fate-suite', 'matroska-test-files', 'mcp-imdb-testdata', 'subtitle-sync')
 
 
 class Volumes:
@@ -73,6 +73,7 @@ def main():
         if not source.is_dir():
             raise SystemExit(f'Missing material directory: {source}')
         files = sorted(p for p in source.rglob('*') if p.is_file()
+                       and p.resolve() != args.manifest.resolve()
                        and not any(x in ('.git', '__pycache__', '.DS_Store') for x in p.parts)
                        and p.suffix != '.pyc')
         writer = Volumes(output, group, args.part_mib * 1024 * 1024)

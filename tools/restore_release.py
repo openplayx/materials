@@ -50,6 +50,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--repo', default='openplayx/materials')
     parser.add_argument('--tag', default='materials-v1')
+    parser.add_argument('--manifest', type=pathlib.Path, default=ROOT / 'release-manifest.json',
+                        help='committed manifest authenticating the selected Release')
     parser.add_argument('--cache', type=pathlib.Path, default=ROOT / '.release-cache')
     parser.add_argument('--group', action='append', help='restore selected groups only')
     parser.add_argument('--offline', action='store_true', help='use already downloaded volumes')
@@ -62,7 +64,7 @@ def main():
                         '--pattern', 'release-manifest.json', '--dir', str(cache), '--clobber'], check=True)
     manifest = json.loads(manifest_path.read_text())
     # The manifest committed with this checkout authenticates the release's checksums.
-    expected = json.loads((ROOT / 'release-manifest.json').read_text())
+    expected = json.loads(args.manifest.read_text())
     if manifest != expected:
         raise SystemExit('Release manifest differs from this checkout; use its matching tag.')
     names = {g['name'] for g in manifest['groups']}

@@ -4,6 +4,7 @@
 
 | 目录 | 内容 | 获取方式 |
 | --- | --- | --- |
+| `subtitle-sync/` | 字幕同步生成素材、校验清单 | 见 `subtitle-sync/README.md`；从独立 Release 恢复或重新生成 |
 | `playback/` | 播放素材、152 项格式清单、来源和校验信息 | 见 `playback/README.md`；运行其中的生成或下载脚本 |
 | `fate-suite/` | FFmpeg FATE 原始样本，本地种子库 | 本地已有副本；来源 https://fate-suite.ffmpeg.org/ |
 | `matroska-test-files/` | Matroska 上游素材仓库（保留原 `.git`） | https://github.com/ietf-wg-cellar/matroska-test-files |
@@ -24,6 +25,8 @@ bash tool/test_advanced.sh
 原始播放运行结果位于 `../package-media/build/formats/`；浏览器验证结果由 `package-media/tool/web_playback_probe.mjs` 写入指定输出路径。原 openplayx-test 本地目录已删除。
 
 ## 下载完整素材
+
+字幕同步素材独立发布为 `subtitle-sync-v1`，恢复命令见 [subtitle-sync/README.md](subtitle-sync/README.md)。以下 `materials-v1` 快照保持不变。
 
 [完整素材快照](https://github.com/openplayx/materials/releases/tag/materials-v1) 包含 `playback`、FATE、Matroska 和 IMDb 的所有素材文件，排除内部 `.git`、系统缓存和 Python 缓存。每个分卷最多 1 GiB，清单中记录逐文件和逐分卷 SHA-256。
 
