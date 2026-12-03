@@ -4,13 +4,14 @@
   "purpose": "OpenPlayX media format regression fixtures",
   "counts": {
     "external_listed_sample": 1,
-    "needs_sample": 25,
-    "local_media": 74,
+    "needs_sample": 14,
+    "local_media": 82,
     "external_file": 43,
     "local_reference": 4,
-    "scenario": 2,
+    "scenario": 4,
     "external_downloaded": 1,
-    "local_disc": 2
+    "local_disc": 2,
+    "not_applicable": 1
   },
   "validation": "See per-task sample status and package-media playback test reports; probing, package-media playback, and real HDR display output are separate checks.",
   "tasks": [
@@ -1473,10 +1474,172 @@
       "issue": "ALL-274",
       "category": "audio_extension",
       "format": "AAX",
-      "status": "needs_sample",
+      "status": "local_media",
       "source_url": "https://samples.ffmpeg.org/allsamples.txt",
-      "notes": "需确认实际格式及合法来源；AAX/MOGG 不绕过 DRM 或加密。",
-      "issue_url": "https://linear.app/allenzhang61/issue/ALL-274"
+      "notes": "原创合成样本；结构生成不代表现有播放内核支持。仅覆盖所注明变体。 CRI AAX / UTF + ADX；不是 Audible AAX，不代表支持 Audible 或任何 DRM。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-274",
+      "path": "fixtures/audio/original.aax",
+      "sha256": "632bc8d3ec95865df2c297b2a38611513507d224b91b7c9654fe7d275463654b",
+      "bytes": 108108,
+      "license": "CC0-1.0; original synthetic OpenPlayX regression fixture",
+      "generator": "build_rare_audio.py",
+      "format_validation": "CRI AAX / UTF + ADX (not Audible); generated from format structure, not an ffprobe result",
+      "probe_method": "ffprobe",
+      "probe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "adpcm_adx",
+            "codec_long_name": "SEGA CRI ADX ADPCM",
+            "codec_type": "audio",
+            "codec_tag_string": "[0][0][0][0]",
+            "codec_tag": "0x0000",
+            "sample_fmt": "s16p",
+            "sample_rate": "32000",
+            "channels": 1,
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "seek_preroll": 0,
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/1000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 6001,
+            "duration": "6.001000",
+            "bit_rate": "144000",
+            "extradata_size": 36,
+            "disposition": {
+              "default": 0,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            }
+          }
+        ],
+        "format": {
+          "nb_streams": 1,
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "format_name": "aax",
+          "format_long_name": "CRI AAX",
+          "start_time": "0.000000",
+          "duration": "6.001000",
+          "size": "108108",
+          "bit_rate": "144119",
+          "probe_score": 100
+        }
+      },
+      "playback_expect": {
+        "tone_hz": 440,
+        "seek": true,
+        "play_to_end": true,
+        "duration_ms": 6000
+      },
+      "variants": [
+        {
+          "id_suffix": "clear",
+          "path": "fixtures/audio/original-clear.aax",
+          "sha256": "7a71f363bb60b8323f204801255b249171ec57c18ea44ade59f75fd3015ecda7",
+          "bytes": 53041,
+          "probe": {
+            "streams": [
+              {
+                "index": 0,
+                "codec_name": "aac",
+                "codec_long_name": "AAC (Advanced Audio Coding)",
+                "profile": "LC",
+                "codec_type": "audio",
+                "codec_tag_string": "mp4a",
+                "codec_tag": "0x6134706d",
+                "mime_codec_string": "mp4a.40.2",
+                "sample_fmt": "fltp",
+                "sample_rate": "32000",
+                "channels": 1,
+                "channel_layout": "mono",
+                "bits_per_sample": 0,
+                "initial_padding": 1024,
+                "seek_preroll": 1024,
+                "id": "0x1",
+                "r_frame_rate": "0/0",
+                "avg_frame_rate": "0/0",
+                "time_base": "1/32000",
+                "start_pts": 0,
+                "start_time": "0.000000",
+                "duration_ts": 192000,
+                "duration": "6.000000",
+                "bit_rate": "68125",
+                "nb_frames": "189",
+                "extradata_size": 5,
+                "disposition": {
+                  "default": 1,
+                  "dub": 0,
+                  "original": 0,
+                  "comment": 0,
+                  "lyrics": 0,
+                  "karaoke": 0,
+                  "forced": 0,
+                  "hearing_impaired": 0,
+                  "visual_impaired": 0,
+                  "clean_effects": 0,
+                  "attached_pic": 0,
+                  "timed_thumbnails": 0,
+                  "non_diegetic": 0,
+                  "captions": 0,
+                  "descriptions": 0,
+                  "metadata": 0,
+                  "dependent": 0,
+                  "still_image": 0,
+                  "multilayer": 0
+                },
+                "tags": {
+                  "language": "und",
+                  "handler_name": "SoundHandler"
+                }
+              }
+            ],
+            "format": {
+              "nb_streams": 1,
+              "nb_programs": 0,
+              "nb_stream_groups": 0,
+              "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+              "format_long_name": "QuickTime / MOV",
+              "start_time": "0.000000",
+              "duration": "6.000000",
+              "size": "53041",
+              "bit_rate": "70721",
+              "probe_score": 100,
+              "tags": {
+                "major_brand": "aax ",
+                "minor_version": "512",
+                "compatible_brands": "aax iso2mp41"
+              }
+            }
+          },
+          "playback_expect": {
+            "tone_hz": 440,
+            "seek": true,
+            "duration_ms": 6000,
+            "play_to_end": true
+          },
+          "notes": "原创未加密 AAX-brand ISO BMFF / AAC；不是 Audible 服务下载文件，不代表 DRM 解密支持。"
+        }
+      ]
     },
     {
       "issue": "ALL-275",
@@ -3252,10 +3415,35 @@
       "issue": "ALL-336",
       "category": "audio_extension",
       "format": "SID",
-      "status": "needs_sample",
+      "status": "local_media",
       "source_url": "https://modland.com/pub/modules/",
-      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
-      "issue_url": "https://linear.app/allenzhang61/issue/ALL-336"
+      "notes": "原创合成样本；结构生成不代表现有播放内核支持。仅覆盖所注明变体。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-336",
+      "path": "fixtures/audio/original.sid",
+      "sha256": "077049f39947805ad1c7a46c14d13668bbdbceaae2f4a20639c64154c9c79289",
+      "bytes": 156,
+      "license": "CC0-1.0; original synthetic OpenPlayX regression fixture",
+      "generator": "build_rare_audio.py",
+      "format_validation": "PSID v2 PAL 6581; generated from format structure, not an ffprobe result",
+      "probe_method": "generator structure; native playback validation recorded separately",
+      "probe": {
+        "format": {
+          "format_name": "PSID v2 PAL 6581",
+          "duration": null
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "sid"
+          }
+        ]
+      },
+      "playback_expect": {
+        "tone_hz": null,
+        "seek": false,
+        "play_to_end": false,
+        "duration_ms": null
+      }
     },
     {
       "issue": "ALL-337",
@@ -3305,9 +3493,9 @@
       "issue": "ALL-339",
       "category": "audio_extension",
       "format": "ADPLUG",
-      "status": "needs_sample",
-      "source_url": "https://modland.com/pub/modules/",
-      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
+      "status": "not_applicable",
+      "source_url": "https://adplug.github.io/download.html",
+      "notes": "用户确认按不适用关闭：AdPlug 是播放库，支持 RAW/IMF/CMF 等具体格式，没有独立 .adplug 规范；调查依据保留于 RARE_AUDIO.md。",
       "issue_url": "https://linear.app/allenzhang61/issue/ALL-339"
     },
     {
@@ -3348,19 +3536,77 @@
       "issue": "ALL-342",
       "category": "audio_extension",
       "format": "DSM",
-      "status": "needs_sample",
+      "status": "local_media",
       "source_url": "https://modland.com/pub/modules/",
-      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
-      "issue_url": "https://linear.app/allenzhang61/issue/ALL-342"
+      "notes": "原创合成样本；结构生成不代表现有播放内核支持。仅覆盖所注明变体。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-342",
+      "path": "fixtures/audio/original.dsm",
+      "sha256": "eaed929bee4655a23f0e994173e2a2badc10f6101ec6fd777f443f31c6c70482",
+      "bytes": 462,
+      "license": "CC0-1.0; original synthetic OpenPlayX regression fixture",
+      "generator": "build_rare_audio.py",
+      "format_validation": "RIFF DSMF / DSIK v2; generated from format structure, not an ffprobe result",
+      "probe_method": "generator structure; native playback validation recorded separately",
+      "probe": {
+        "format": {
+          "format_name": "RIFF DSMF / DSIK v2",
+          "duration": 3.84
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s8"
+          }
+        ]
+      },
+      "playback_expect": {
+        "tone_hz": null,
+        "seek": true,
+        "play_to_end": true,
+        "duration_ms": 3840
+      }
     },
     {
       "issue": "ALL-343",
       "category": "audio_extension",
       "format": "DSP",
-      "status": "needs_sample",
+      "status": "local_media",
       "source_url": "https://github.com/bnnm/vgmstream-test/blob/main/doc/FORMATS.md",
-      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
-      "issue_url": "https://linear.app/allenzhang61/issue/ALL-343"
+      "notes": "原创合成样本；结构生成不代表现有播放内核支持。仅覆盖所注明变体。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-343",
+      "path": "fixtures/audio/original.dsp",
+      "sha256": "d8d75f3f009159c744bfa005e21af8df02efcf7c4bb2f5456b4c4d93978c19cd",
+      "bytes": 109811,
+      "license": "CC0-1.0; original synthetic OpenPlayX regression fixture",
+      "generator": "build_rare_audio.py",
+      "format_validation": "Nintendo GC-ADPCM / DSP; generated from format structure, not an ffprobe result",
+      "probe_method": "generator structure; native playback validation recorded separately",
+      "probe": {
+        "format": {
+          "format_name": "Nintendo GC-ADPCM / DSP",
+          "duration": 6.0
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "adpcm_thp",
+            "sample_rate": "32000",
+            "channels": 1
+          }
+        ]
+      },
+      "playback_expect": {
+        "tone_hz": 440,
+        "seek": true,
+        "play_to_end": true,
+        "duration_ms": 6000
+      },
+      "encoder": {
+        "name": "VGAudio",
+        "revision": "9d8f6ea04c83cccccb3dd7851a631bbd53a8dbbe",
+        "license": "MIT",
+        "url": "https://github.com/Thealexbarney/VGAudio"
+      }
     },
     {
       "issue": "ALL-344",
@@ -3528,28 +3774,85 @@
       "issue": "ALL-354",
       "category": "audio_extension",
       "format": "UNI",
-      "status": "needs_sample",
+      "status": "local_media",
       "source_url": "https://modland.com/pub/modules/",
-      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
-      "issue_url": "https://linear.app/allenzhang61/issue/ALL-354"
+      "notes": "原创合成样本；结构生成不代表现有播放内核支持。仅覆盖所注明变体。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-354",
+      "path": "fixtures/audio/original.uni",
+      "sha256": "3a34803e57cec1abc9aadffb13bb7ebba16d3baba2a7c7644f462d2fa9c96ffc",
+      "bytes": 316,
+      "license": "CC0-1.0; original synthetic OpenPlayX regression fixture",
+      "generator": "build_rare_audio.py",
+      "format_validation": "APlayer UNIMod 1.06; generated from format structure, not an ffprobe result",
+      "probe_method": "generator structure; native playback validation recorded separately",
+      "probe": {
+        "format": {
+          "format_name": "APlayer UNIMod 1.06",
+          "duration": 3.84
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_s8"
+          }
+        ]
+      },
+      "playback_expect": {
+        "tone_hz": null,
+        "seek": true,
+        "play_to_end": true,
+        "duration_ms": 3840
+      }
     },
     {
       "issue": "ALL-355",
       "category": "audio_extension",
       "format": "XSP",
-      "status": "needs_sample",
-      "source_url": null,
-      "notes": "Kodi 智能播放列表，需媒体库和引用解析，不是独立媒体。",
-      "issue_url": "https://linear.app/allenzhang61/issue/ALL-355"
+      "status": "scenario",
+      "source_url": "https://kodi.wiki/view/Smart_playlists",
+      "notes": "原创合法 XML 查询样本；需配套包含 original 文件名的音频媒体库。App 已实现本地 songs 规则子集、可见库查询及队列播放；仍不按普通音频纳入扫描或 pack 解码用例，实测见 RARE_AUDIO.md。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-355",
+      "path": "fixtures/reference/original.xsp",
+      "sha256": "c6cea3f20ef44153b8c8cae627d1949cee5849ef292e4db626e7eca77168b2d8",
+      "bytes": 257,
+      "license": "CC0-1.0; original synthetic fixture",
+      "generator": "build_rare_audio.py"
     },
     {
       "issue": "ALL-356",
       "category": "audio_extension",
       "format": "YMF",
-      "status": "needs_sample",
-      "source_url": "https://modland.com/pub/modules/",
-      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
-      "issue_url": "https://linear.app/allenzhang61/issue/ALL-356"
+      "status": "local_media",
+      "source_url": "https://github.com/vgmstream/vgmstream/blob/master/src/meta/ymf.c",
+      "notes": "原创合成样本；结构生成不代表现有播放内核支持。仅覆盖所注明变体。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-356",
+      "path": "fixtures/audio/original.ymf",
+      "sha256": "51050cb8e8b9b7fb380735210550be6f886dbfa7ff1ad1d38570f5bb9b03a802",
+      "bytes": 262528,
+      "license": "CC0-1.0; original synthetic OpenPlayX regression fixture",
+      "generator": "build_rare_audio.py",
+      "format_validation": "Yuke YMF audio / stereo GC-ADPCM; generated from format structure, not an ffprobe result",
+      "probe_method": "generator structure; native playback validation recorded separately",
+      "probe": {
+        "format": {
+          "format_name": "Yuke YMF audio / stereo GC-ADPCM",
+          "duration": 6.0
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "adpcm_thp",
+            "sample_rate": "32000",
+            "channels": 2
+          }
+        ]
+      },
+      "playback_expect": {
+        "tone_hz": 440,
+        "seek": true,
+        "play_to_end": true,
+        "duration_ms": 6000
+      }
     },
     {
       "issue": "ALL-357",
@@ -3625,10 +3928,15 @@
       "issue": "ALL-361",
       "category": "audio_extension",
       "format": "CDA",
-      "status": "needs_sample",
+      "status": "scenario",
       "source_url": null,
-      "notes": "需要音频 CD 设备及真实 CD track 引用，不是独立可播放音频。",
-      "issue_url": "https://linear.app/allenzhang61/issue/ALL-361"
+      "notes": "原创 RIFF/CDDA 音轨引用，仅用于解析与无光盘失败行为测试，不包含音频，不代表真实光驱验收。用户已同意先完成软件部分并保留设备验收。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-361",
+      "path": "fixtures/reference/original.cda",
+      "bytes": 44,
+      "sha256": "3e52dd9a070c617510635383a8b0954a1ede0d34b9facd62030d03ae871f45c1",
+      "generator": "build_rare_audio.py",
+      "license": "CC0-1.0; original synthetic descriptor"
     },
     {
       "issue": "ALL-362",
@@ -3664,10 +3972,43 @@
       "issue": "ALL-364",
       "category": "audio_extension",
       "format": "HPS",
-      "status": "needs_sample",
+      "status": "local_media",
       "source_url": "https://github.com/bnnm/vgmstream-test/blob/main/doc/FORMATS.md",
-      "notes": "需锁定许可合适、可正常播放的真实文件；不能使用仅用于崩溃测试的坏文件。",
-      "issue_url": "https://linear.app/allenzhang61/issue/ALL-364"
+      "notes": "原创合成样本；结构生成不代表现有播放内核支持。仅覆盖所注明变体。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-364",
+      "path": "fixtures/audio/original.hps",
+      "sha256": "b45a27037c8cf15ec2c758481788efce414e048b6ec7b247c3d247f2f2478222",
+      "bytes": 109920,
+      "license": "CC0-1.0; original synthetic OpenPlayX regression fixture",
+      "generator": "build_rare_audio.py",
+      "format_validation": "Nintendo GC-ADPCM / HPS; generated from format structure, not an ffprobe result",
+      "probe_method": "generator structure; native playback validation recorded separately",
+      "probe": {
+        "format": {
+          "format_name": "Nintendo GC-ADPCM / HPS",
+          "duration": 6.0
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "adpcm_thp",
+            "sample_rate": "32000",
+            "channels": 1
+          }
+        ]
+      },
+      "playback_expect": {
+        "tone_hz": 440,
+        "seek": true,
+        "play_to_end": true,
+        "duration_ms": 6000
+      },
+      "encoder": {
+        "name": "VGAudio",
+        "revision": "9d8f6ea04c83cccccb3dd7851a631bbd53a8dbbe",
+        "license": "MIT",
+        "url": "https://github.com/Thealexbarney/VGAudio"
+      }
     },
     {
       "issue": "ALL-365",
@@ -3726,10 +4067,37 @@
       "issue": "ALL-368",
       "category": "audio_extension",
       "format": "NMF",
-      "status": "needs_sample",
+      "status": "local_media",
       "source_url": "https://samples.ffmpeg.org/allsamples.txt",
-      "notes": "需确认实际格式及合法来源；AAX/MOGG 不绕过 DRM 或加密。",
-      "issue_url": "https://linear.app/allenzhang61/issue/ALL-368"
+      "notes": "原创合成样本；结构生成不代表现有播放内核支持。仅覆盖所注明变体。 NICE packet-stream，单音轨 G.711 mu-law；以 nmf_to_wav 的上游包解析器独立核对，不涵盖其他编码或多音轨。",
+      "issue_url": "https://linear.app/allenzhang61/issue/ALL-368",
+      "path": "fixtures/audio/original.nmf",
+      "sha256": "d9a413e049c0f6f845df4961e6fd40c8a6466fe505a362593c070857f1a3d38f",
+      "bytes": 63028,
+      "license": "CC0-1.0; original synthetic OpenPlayX regression fixture",
+      "generator": "build_rare_audio.py",
+      "format_validation": "NICE packet stream / single G.711 mu-law; generated from format structure, not an ffprobe result",
+      "probe_method": "generator structure; native playback validation recorded separately",
+      "probe": {
+        "format": {
+          "format_name": "NICE packet stream / single G.711 mu-law",
+          "duration": 6.0
+        },
+        "streams": [
+          {
+            "codec_type": "audio",
+            "codec_name": "pcm_mulaw",
+            "sample_rate": "8000",
+            "channels": 1
+          }
+        ]
+      },
+      "playback_expect": {
+        "tone_hz": 440,
+        "seek": true,
+        "play_to_end": true,
+        "duration_ms": 6000
+      }
     },
     {
       "issue": "ALL-369",

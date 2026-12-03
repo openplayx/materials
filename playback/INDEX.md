@@ -1,8 +1,7 @@
 # OpenPlayX 测试素材索引（ALL-209）
 
-152 个子任务均已登记；各状态数量以 manifest.json 的 counts 为准，完整目录与已下载外部媒体分别登记。
-
-“已生成”表示素材结构/探测已校验，不等于 OpenPlayX 播放或 HDR 显示输出验收。外部候选与已下载媒体按状态区分；播放结果见 ../reports/advanced-playback/。
+152 项任务；本地文件状态表示素材可用，不表示 App 已完成播放验收。
+各状态数量：{"external_listed_sample": 1, "needs_sample": 14, "local_media": 82, "external_file": 43, "local_reference": 4, "scenario": 4, "external_downloaded": 1, "local_disc": 2, "not_applicable": 1}
 
 | Linear | 格式 | 状态 | 素材路径 / 来源 |
 |---|---|---|---|
@@ -70,7 +69,7 @@
 | [ALL-271](https://linear.app/allenzhang61/issue/ALL-271) | audio_extension / VOX | needs_sample | [待检索来源](https://samples.ffmpeg.org/allsamples.txt) |
 | [ALL-272](https://linear.app/allenzhang61/issue/ALL-272) | audio_extension / 3GP | local_media | fixtures/audio/voice.3gp |
 | [ALL-273](https://linear.app/allenzhang61/issue/ALL-273) | audio_extension / AA | external_file | [bush.aa](https://fate-suite.ffmpeg.org/aa/bush.aa) |
-| [ALL-274](https://linear.app/allenzhang61/issue/ALL-274) | audio_extension / AAX | needs_sample | [待检索来源](https://samples.ffmpeg.org/allsamples.txt) |
+| [ALL-274](https://linear.app/allenzhang61/issue/ALL-274) | audio_extension / AAX | local_media | fixtures/audio/original.aax |
 | [ALL-275](https://linear.app/allenzhang61/issue/ALL-275) | audio_extension / M4B | local_media | fixtures/audio/book.m4b |
 | [ALL-276](https://linear.app/allenzhang61/issue/ALL-276) | audio_extension / MOD | local_media | fixtures/audio/tone.mod |
 | [ALL-285](https://linear.app/allenzhang61/issue/ALL-285) | test_framework / 单格式测试矩阵与素材清单 | scenario | manifest.json |
@@ -124,14 +123,14 @@
 | [ALL-333](https://linear.app/allenzhang61/issue/ALL-333) | audio_extension / IT | external_file | [4th_Symmetriad.it](https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/4th_Symmetriad.it) |
 | [ALL-334](https://linear.app/allenzhang61/issue/ALL-334) | audio_extension / S3M | external_file | [inside_out.s3m](https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/inside_out.s3m) |
 | [ALL-335](https://linear.app/allenzhang61/issue/ALL-335) | audio_extension / NSF | needs_sample | [待检索来源](https://modland.com/pub/modules/) |
-| [ALL-336](https://linear.app/allenzhang61/issue/ALL-336) | audio_extension / SID | needs_sample | [待检索来源](https://modland.com/pub/modules/) |
+| [ALL-336](https://linear.app/allenzhang61/issue/ALL-336) | audio_extension / SID | local_media | fixtures/audio/original.sid |
 | [ALL-337](https://linear.app/allenzhang61/issue/ALL-337) | audio_extension / 669 | external_file | [sonic_boom.669](https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/sonic_boom.669) |
 | [ALL-338](https://linear.app/allenzhang61/issue/ALL-338) | audio_extension / ADX | local_media | fixtures/audio/game.adx |
-| [ALL-339](https://linear.app/allenzhang61/issue/ALL-339) | audio_extension / ADPLUG | needs_sample | [待检索来源](https://modland.com/pub/modules/) |
+| [ALL-339](https://linear.app/allenzhang61/issue/ALL-339) | audio_extension / ADPLUG | not_applicable | [AdPlug 是库](https://adplug.github.io/download.html) |
 | [ALL-340](https://linear.app/allenzhang61/issue/ALL-340) | audio_extension / AMF | external_file | [musicind.amf](https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/musicind.amf) |
 | [ALL-341](https://linear.app/allenzhang61/issue/ALL-341) | audio_extension / DMF | external_file | [FROZEN.DMF](https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/FROZEN.DMF) |
-| [ALL-342](https://linear.app/allenzhang61/issue/ALL-342) | audio_extension / DSM | needs_sample | [待检索来源](https://modland.com/pub/modules/) |
-| [ALL-343](https://linear.app/allenzhang61/issue/ALL-343) | audio_extension / DSP | needs_sample | [待检索来源](https://github.com/bnnm/vgmstream-test/blob/main/doc/FORMATS.md) |
+| [ALL-342](https://linear.app/allenzhang61/issue/ALL-342) | audio_extension / DSM | local_media | fixtures/audio/original.dsm |
+| [ALL-343](https://linear.app/allenzhang61/issue/ALL-343) | audio_extension / DSP | local_media | fixtures/audio/original.dsp |
 | [ALL-344](https://linear.app/allenzhang61/issue/ALL-344) | audio_extension / FAR | external_file | [thunddrm.far](https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/thunddrm.far) |
 | [ALL-345](https://linear.app/allenzhang61/issue/ALL-345) | audio_extension / GDM | external_file | [3d_foot.gdm](https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/3d_foot.gdm) |
 | [ALL-346](https://linear.app/allenzhang61/issue/ALL-346) | audio_extension / GYM | needs_sample | [待检索来源](https://modland.com/pub/modules/) |
@@ -142,19 +141,19 @@
 | [ALL-351](https://linear.app/allenzhang61/issue/ALL-351) | audio_extension / SFX | external_file | [SFX.Crockett's_theme](https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/SFX.Crockett%27s_theme) |
 | [ALL-352](https://linear.app/allenzhang61/issue/ALL-352) | audio_extension / STM | external_file | [fracture.stm](https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/fracture.stm) |
 | [ALL-353](https://linear.app/allenzhang61/issue/ALL-353) | audio_extension / ULT | external_file | [cybocult.ult](https://raw.githubusercontent.com/libxmp/libxmp/master/test-dev/data/m/cybocult.ult) |
-| [ALL-354](https://linear.app/allenzhang61/issue/ALL-354) | audio_extension / UNI | needs_sample | [待检索来源](https://modland.com/pub/modules/) |
-| [ALL-355](https://linear.app/allenzhang61/issue/ALL-355) | audio_extension / XSP | needs_sample | 待补 |
-| [ALL-356](https://linear.app/allenzhang61/issue/ALL-356) | audio_extension / YMF | needs_sample | [待检索来源](https://modland.com/pub/modules/) |
+| [ALL-354](https://linear.app/allenzhang61/issue/ALL-354) | audio_extension / UNI | local_media | fixtures/audio/original.uni |
+| [ALL-355](https://linear.app/allenzhang61/issue/ALL-355) | audio_extension / XSP | scenario | fixtures/reference/original.xsp |
+| [ALL-356](https://linear.app/allenzhang61/issue/ALL-356) | audio_extension / YMF | local_media | fixtures/audio/original.ymf |
 | [ALL-357](https://linear.app/allenzhang61/issue/ALL-357) | audio_extension / ACT | external_file | [REC01.act](https://samples.ffmpeg.org/A-codecs/act/REC01.act) |
 | [ALL-358](https://linear.app/allenzhang61/issue/ALL-358) | audio_extension / ADP | external_file | [shakespr_partial.adp](https://fate-suite.ffmpeg.org/adp/shakespr_partial.adp) |
 | [ALL-359](https://linear.app/allenzhang61/issue/ALL-359) | audio_extension / AFC | needs_sample | [待检索来源](https://github.com/bnnm/vgmstream-test/blob/main/doc/FORMATS.md) |
 | [ALL-360](https://linear.app/allenzhang61/issue/ALL-360) | audio_extension / AST | local_media | fixtures/audio/game.ast |
-| [ALL-361](https://linear.app/allenzhang61/issue/ALL-361) | audio_extension / CDA | needs_sample | 待补 |
+| [ALL-361](https://linear.app/allenzhang61/issue/ALL-361) | audio_extension / CDA | scenario | fixtures/reference/original.cda |
 | [ALL-362](https://linear.app/allenzhang61/issue/ALL-362) | audio_extension / CUE | local_reference | fixtures/reference/tone.cue |
 | [ALL-363](https://linear.app/allenzhang61/issue/ALL-363) | audio_extension / DVF | external_file | [taxis.dvf](https://samples.ffmpeg.org/A-codecs/MSV/taxis.dvf) |
-| [ALL-364](https://linear.app/allenzhang61/issue/ALL-364) | audio_extension / HPS | needs_sample | [待检索来源](https://github.com/bnnm/vgmstream-test/blob/main/doc/FORMATS.md) |
+| [ALL-364](https://linear.app/allenzhang61/issue/ALL-364) | audio_extension / HPS | local_media | fixtures/audio/original.hps |
 | [ALL-365](https://linear.app/allenzhang61/issue/ALL-365) | audio_extension / MMF | local_media | fixtures/audio/ringtone.mmf |
 | [ALL-366](https://linear.app/allenzhang61/issue/ALL-366) | audio_extension / MOGG | needs_sample | [待检索来源](https://samples.ffmpeg.org/allsamples.txt) |
 | [ALL-367](https://linear.app/allenzhang61/issue/ALL-367) | audio_extension / MSV | external_file | [07011600.MSV](https://samples.ffmpeg.org/A-codecs/MSV/07011600.MSV) |
-| [ALL-368](https://linear.app/allenzhang61/issue/ALL-368) | audio_extension / NMF | needs_sample | [待检索来源](https://samples.ffmpeg.org/allsamples.txt) |
+| [ALL-368](https://linear.app/allenzhang61/issue/ALL-368) | audio_extension / NMF | local_media | fixtures/audio/original.nmf |
 | [ALL-369](https://linear.app/allenzhang61/issue/ALL-369) | audio_extension / PLS | local_reference | fixtures/reference/test.pls |

@@ -1,6 +1,20 @@
 # OpenPlayX 格式兼容性测试包（ALL-209）
 
-本包将父任务的 152 条子任务与测试素材/外部来源/缺失状态一一对应。请先阅读 INDEX.md，自动化流程使用 manifest.json。所有 `fixtures/` 下的文件为本地原创合成内容，媒体文件经 FFmpeg 7.1.5 的 ffprobe 读取，引用格式为自建合法引用。并未运行 OpenPlayX 或进行真机播放验收。部分样本只覆盖基础变体，不能证明 HDR 真机输出、无损直通或完整光盘支持。
+## 稀有音频补充（2026-12-03）
+
+`build_rare_audio.py` 生成原创 SID、DSIK DSM、UNIMod、CRI AAX、未加密 AAX 品牌 AAC、NICE NMF、Kodi XSP 和 CDA 描述文件。
+传入 `--vgaudio-source /path/to/VGAudio` 可使用当前 .NET SDK 编译固定上游源码，补建 DSP/HPS/YMF；
+也可传 `--vgaudio-cli /path/to/VGAudioCli.dll --vgaudio-revision <commit>` 指定已编译工具。
+所有音频均为原创合成内容，按 CC0-1.0 提供。哈希、工具版本及格式结构说明在 `rare-audio-manifest.json`；
+主清单和索引由生成器同步。`probe_method` 明确区分 ffprobe 与生成器结构检查。
+XSP/CDA 为引用场景，不当作普通音频文件；ADPLUG 经用户确认按不适用关闭。
+
+macOS 与 iOS 26.5 模拟器均已通过九个音频文件及 XSP 查询结果的实际播放。完整平台结果、Seek、边界及复现见
+`../../package-media/formats/RARE_AUDIO.md`。clear AAX 为原创未加密容器，非 Audible 服务下载；
+不实现 DRM 绕过。CDA 软件已完成，用户确认保留真实光驱/音频 CD 设备验收。
+生成样本和局部实测不等于所有平台/变体兼容。
+
+本包将父任务的 152 条子任务与测试素材/外部来源/缺失状态一一对应。请先阅读 INDEX.md，自动化流程使用 manifest.json。所有 `fixtures/` 下的文件为本地原创合成内容；常规媒体经 ffprobe 读取，稀有格式的结构检查方式见逐项 `probe_method`，引用格式为自建合法引用。素材状态不代表播放验收，新增稀有音频的 App 实测见上节；尚无本轮真机播放验收。部分样本只覆盖基础变体，不能证明 HDR 真机输出、无损直通或完整光盘支持。
 
 - `fixtures/`：实际生成的小型媒体和字幕文件，按类别存放。大部分 3 秒；DV、4K 等体积较大。部分视频没有音轨，用于单编码验证；需要 A/V 同步时另加音轨。字幕可与 `fixtures/common/baseline.mp4` 配对。合成内容可用于项目回归测试。
 - `manifest.json`：任务 ID、素材路径、SHA-256、文件大小、ffprobe 结果、外部来源及状态。

@@ -65,10 +65,15 @@ if advanced_path.exists():
  advanced=json.loads(advanced_path.read_text())
  for t in tasks:
   if t['issue'] in advanced:t.update(advanced[t['issue']])
+rare_path=R/'rare-audio-manifest.json'
+if rare_path.exists():
+ rare=json.loads(rare_path.read_text())
+ for t in tasks:
+  if t['issue'] in rare:t.update(rare[t['issue']])
 counts=collections.Counter(x['status'] for x in tasks); print(counts)
-manifest={'schema_version':1,'parent_issue':'ALL-209','purpose':'OpenPlayX media format regression fixtures','counts':dict(counts),'validation':'ffprobe only; no OpenPlayX playback claims; check per-file rights/status and package-media playback test reports','tasks':tasks}
+manifest={'schema_version':1,'parent_issue':'ALL-209','purpose':'OpenPlayX media format regression fixtures','counts':dict(counts),'validation':'Per-task probe_method distinguishes ffprobe from structure inspection; sample availability is not a playback claim; see package-media reports','tasks':tasks}
 (R/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')
-lines=['# OpenPlayX 测试素材索引（ALL-209）','',f'152 个子任务均已登记。实际本地媒体/字幕样本 {counts["local_media"]} 项，引用文件 {counts["local_reference"]} 项，外部文件候选 {counts["external_file"]} 项，外部页面具名候选 {counts["external_listed_sample"]} 项，尚待找素材 {counts["needs_sample"]} 项，场景/框架 {counts["scenario"]} 项，完整目录 {counts["local_disc"]} 项，已下载外部媒体 {counts["external_downloaded"]} 项。','', '“已生成”仅表示可被 ffprobe 解析或有效引用文本，不表示 OpenPlayX 已成功播放。外部候选与已下载媒体按状态区分；许可逐个核实，播放结果见独立报告。','', '| Linear | 格式 | 状态 | 素材路径 / 来源 |','|---|---|---|---|']
+lines=['# OpenPlayX 测试素材索引（ALL-209）','',f'152 个子任务均已登记。实际本地媒体/字幕样本 {counts["local_media"]} 项，引用文件 {counts["local_reference"]} 项，外部文件候选 {counts["external_file"]} 项，外部页面具名候选 {counts["external_listed_sample"]} 项，尚待找素材 {counts["needs_sample"]} 项，场景/框架 {counts["scenario"]} 项，不适用 {counts["not_applicable"]} 项，完整目录 {counts["local_disc"]} 项，已下载外部媒体 {counts["external_downloaded"]} 项。','', '“已生成”仅表示可被 ffprobe 解析或有效引用文本，不表示 OpenPlayX 已成功播放。外部候选与已下载媒体按状态区分；许可逐个核实，播放结果见独立报告。','', '| Linear | 格式 | 状态 | 素材路径 / 来源 |','|---|---|---|---|']
 for t in tasks:
  src=t.get('path') or ', '.join('['+f['filename']+']('+f['url']+')' for f in t.get('files',[])) or ('['+t.get('sample_name','待检索来源')+']('+t['source_url']+')' if t.get('source_url') else '待补')
  lines.append(f'| [{t["issue"]}]({t["issue_url"]}) | {t["category"]} / {t["format"]} | {t["status"]} | {src} |')

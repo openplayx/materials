@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smartplaylist type="songs"><name>OpenPlayX original fixtures</name><match>all</match><rule field="filename" operator="contains"><value>original</value></rule><order direction="ascending">title</order></smartplaylist>
