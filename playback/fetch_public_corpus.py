@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Download, verify, and index public media test fixtures by source (ALL-370).
 
-Organizes fixtures under materials/playback/public/<source_id>/ with per-source SOURCE.json
-and a unified materials/playback/public/manifest.json recording download timestamps, Git
+Organizes fixtures under test-materials/playback/public/<source_id>/ with per-source SOURCE.json
+and a unified test-materials/playback/public/manifest.json recording download timestamps, Git
 commit hashes / HTTP validators, SHA-256 digests, licenses, and ffprobe metadata.
 
 Usage:
@@ -893,7 +893,7 @@ def render_readme(manifest: dict) -> str:
         "# OpenPlayX 公开媒体测试素材库（ALL-370）",
         "",
         f"- 更新时间：`{manifest['updated_at']}`",
-        "- 下载/校验脚本：`python3 materials/playback/fetch_public_corpus.py`（支持重试、限大小、SHA-256 去重与离线复用）",
+        "- 下载/校验脚本：`python3 test-materials/playback/fetch_public_corpus.py`（支持重试、限大小、SHA-256 去重与离线复用）",
         "- 说明：各来源独立存放在子目录中，并附带 `SOURCE.json` 记录来源 URL、commit hash（Git 仓库）或 HTTP 元数据、下载时间、许可证和 `ffprobe` 校验结果。下载的二进制素材不提交 Git。",
         "",
         "## 来源总览",

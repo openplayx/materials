@@ -1,4 +1,4 @@
-# materials 提交惯例
+# test-materials 提交惯例
 
 本仓库采用 Git 保存脚本、清单和原创小样本，GitHub Releases 保存大型完整素材的方式。提交和推送前必须先阅读本文件、`README.md` 和 `.gitignore`。即使用户要求“全部提交”或批量处理多个仓库，也要先按此惯例判断新增文件的存储位置。
 

@@ -1,6 +1,6 @@
 # 字幕同步测试素材
 
-此目录保存 `package-media` 字幕同步测试的生成素材。Git 只保存本说明和 `release-manifest.json`；视频、字幕、内嵌字幕及生成索引保存在 [subtitle-sync-v1 Release](https://github.com/openplayx/materials/releases/tag/subtitle-sync-v1) 的分卷附件中。
+此目录保存 `package-media` 字幕同步测试的生成素材。Git 只保存本说明和 `release-manifest.json`；视频、字幕、内嵌字幕及生成索引保存在 [subtitle-sync-v1 Release](https://github.com/openplayx/test-materials/releases/tag/subtitle-sync-v1) 的分卷附件中。
 
 ## 恢复
 

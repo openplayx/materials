@@ -1,4 +1,6 @@
-# OpenPlayX 共享素材
+# test-materials
+
+OpenPlayX 共享测试素材。
 
 此目录集中大型共享素材及其来源清单、下载和生成脚本。Git 保存脚本、清单和原创小样本；完整素材以分卷附件保存在 GitHub Releases。测试代码和各 Package 的小型测试样本保留在各自仓库。
 
@@ -20,7 +22,7 @@ bash tool/test_public_corpus.sh --engine auto
 bash tool/test_advanced.sh
 ```
 
-以上脚本默认使用同级 `../materials/playback`。`OPX_FORMAT_PACK`、`OPX_PUBLIC_CORPUS` 及准备脚本的路径参数可以指定其他素材位置。
+以上脚本默认使用同级 `../test-materials/playback`。`OPX_FORMAT_PACK`、`OPX_PUBLIC_CORPUS` 及准备脚本的路径参数可以指定其他素材位置。
 
 素材来源和逐文件许可记录保存在 `playback/manifest.json`、`playback/advanced-manifest.json`、`playback/public/manifest.json` 和各来源的 `SOURCE.json`。本目录不对第三方素材授予额外许可；下载的二进制、上游副本及 IMDb 数据由 `.gitignore` 从 Git 提交排除，并包含在完整素材 Release 中。原创合成样本及其生成脚本保留在播放素材包中。
 
@@ -30,13 +32,13 @@ bash tool/test_advanced.sh
 
 字幕同步素材独立发布为 `subtitle-sync-v1`，恢复命令见 [subtitle-sync/README.md](subtitle-sync/README.md)。以下 `materials-v1` 快照保持不变。
 
-[完整素材快照](https://github.com/openplayx/materials/releases/tag/materials-v1) 包含 `playback`、FATE、Matroska 和 IMDb 的所有素材文件，排除内部 `.git`、系统缓存和 Python 缓存。每个分卷最多 1 GiB，清单中记录逐文件和逐分卷 SHA-256。
+[完整素材快照](https://github.com/openplayx/test-materials/releases/tag/materials-v1) 包含 `playback`、FATE、Matroska 和 IMDb 的所有素材文件，排除内部 `.git`、系统缓存和 Python 缓存。每个分卷最多 1 GiB，清单中记录逐文件和逐分卷 SHA-256。
 
 需要 GitHub CLI（`gh`）和 Python 3.12+：
 
 ```sh
-git clone https://github.com/openplayx/materials.git
-cd materials
+git clone https://github.com/openplayx/test-materials.git
+cd test-materials
 python3 tools/restore_release.py
 # 也可以只恢复一类素材
 python3 tools/restore_release.py --group playback

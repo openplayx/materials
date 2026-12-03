@@ -48,7 +48,7 @@ def digest(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--repo', default='openplayx/materials')
+    parser.add_argument('--repo', default='openplayx/test-materials')
     parser.add_argument('--tag', default='materials-v1')
     parser.add_argument('--manifest', type=pathlib.Path, default=ROOT / 'release-manifest.json',
                         help='committed manifest authenticating the selected Release')
